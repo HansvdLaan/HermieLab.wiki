@@ -17,6 +17,7 @@ This wiki aims to provide an overview of all features and how to use them. Howev
             <version>0.1-SNAPSHOT</version>
         </dependency>
 </details>
+* asdfsdf
 * Add the hermielab.general.AnnotationsProcessor to your annotationsProcessors in the maven build settings
 <details>  
 <summary>Example how your build settings might look:</summary>
