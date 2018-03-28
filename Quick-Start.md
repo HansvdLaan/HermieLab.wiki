@@ -2,7 +2,7 @@ This wiki aims to provide an overview of all features and how to use them. Howev
 
 * Clone the HermieLab repository
 * Install HermieLab via Maven
-* Add the following dependencies to your pom: <details>
-  <summary>Click to expand</summary>
+* <details>
+  <summary>Add the following dependencies to your pom:</summary>
   whatever
 </details>
