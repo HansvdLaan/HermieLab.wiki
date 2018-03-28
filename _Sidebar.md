@@ -9,6 +9,8 @@
 
 [[Features]]
 
+[[Music Box Example]]
+
 [[Examples]]
 
 # Setup Generation
