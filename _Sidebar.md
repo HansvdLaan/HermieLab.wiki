@@ -3,8 +3,6 @@
 
 [[Introduction]]
 
-[[Quick Start]]
-
 [[Automata Learning]]
 
 [[Getting Started]]
