@@ -3,7 +3,9 @@
 
 [[Introduction]]
 
-[[Automata Learning]]
+[[Automata Learning (Basic)]]
+
+[[Automata Learning (Advanced)]]
 
 [[Getting Started]]
 
