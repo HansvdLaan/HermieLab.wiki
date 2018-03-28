@@ -4,7 +4,7 @@ This wiki aims to provide an overview of all features and how to use them. Howev
 * Install HermieLab via Maven
 * <details>
   <summary>Add the following dependencies to your pom:</summary>
-  `        <dependency>
+          <dependency>
             <groupId>hansvdlaan.hermielab</groupId>
             <artifactId>annotations</artifactId>
             <version>0.1-SNAPSHOT</version>
@@ -14,5 +14,5 @@ This wiki aims to provide an overview of all features and how to use them. Howev
             <groupId>hansvdlaan.hermielab</groupId>
             <artifactId>processor</artifactId>
             <version>0.1-SNAPSHOT</version>
-        </dependency>`
+        </dependency>
 </details>
