@@ -1,7 +1,7 @@
 # Overview
-[[Quick start]]
+[[Home]]
 
-[[Browser benefits]]
+[[Getting Started]]
 
 [[Features]]
 
