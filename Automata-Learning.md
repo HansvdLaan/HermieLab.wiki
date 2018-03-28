@@ -12,7 +12,14 @@ The learned models are Finite State Machines (FSMs). Currently, HermieLab suppor
 
 # Going a bit more in depth
 //TODO: Image with equivilance and membership queries
-The learning is done by the learner asking membership queries and equivalence queries to a teacher as to extract behavioural information and by successively refining its hypothesis automaton (the automaton which the learner believes models the SUL’s behaviour) based on the answers. A membership query tests whether a word is accepted by the target system, that is the word is in the target system’s automaton’s language. Membership queries have to be independent: two queries with the same word should always lead to the same state. An equivalence query checks the hypothesis automaton for language equivalence with respect to the system (i.e. the constructed automaton correctly represents the behaviour of the SUL) and provides a counterexample if they are not equal. When they are equal, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. 
+
+The learning is done by the learner asking membership queries and equivalence queries to a teacher as to extract behavioral information and by successively refining its hypothesis automaton (the automaton which the learner believes models the SUL’s behavior) based on the answers. 
+
+A membership query tests whether a sequence of actions is accepted by the SUL and
+
+An equivalence query checks whether the tot nu toe gebouwde hypothesis automaton correctly represents the behaviour of the SUL and provides a counterexample if they are not equal. When they are equal, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. 
+
+A membership query tests whether a word is accepted by the target system, that is the word is in the target system’s automaton’s language. Membership queries have to be independent: two queries with the same word should always lead to the same state. An equivalence query checks the hypothesis automaton for language equivalence with respect to the system (i.e. the constructed automaton correctly represents the behaviour of the SUL) and provides a counterexample if they are not equal. When they are equal, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. 
 
 # Challanges in practical applications
 There are 
