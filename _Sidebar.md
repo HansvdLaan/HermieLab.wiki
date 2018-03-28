@@ -1,32 +1,45 @@
 # Overview
 [[Home]]
 
-[[Introduction: What's it about]]
+[[Introduction]]
+
+[[Automata Learning]]
 
 [[Getting Started]]
 
 [[Features]]
 
-[[Examples]]
+[[Music Box Example]]
 
-# Test design
-[[Interfaces]]
+# Setup Generation
+[[Basic Generation]]
 
-[[XML specification]]
+[[Setup Annotations]]
 
-[[Test_create tool]]
+[[Alphabet Annotations]]
 
-[[Pooling tests]]
+[[Util Annotations]]
 
-# Running a test
-[[Local test]]
+[[Constraints]]
 
-[[Remote test]]
+# Experiments
+[[Basic Experiments]]
 
-[[Sample rate]]
+[[Creating your own]]
 
-# Other
+# Setup Components
+[[Overview]]
 
-[[Analysis and diagnostics]]
+[[Adapter]]
 
-[[Troubleshooting]]
+[[Injector]]
+
+[[Instance Manager]]
+
+[[Checkers]]
+
+#Advanced
+[[Model Transformations]]
+
+[[Code Generation]]
+
