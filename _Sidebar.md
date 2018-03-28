@@ -11,6 +11,8 @@
 
 [[Music Box Example]]
 
+[[Examples]]
+
 # Setup Generation
 [[Basic Generation]]
 
