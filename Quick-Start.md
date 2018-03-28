@@ -19,9 +19,8 @@ This wiki aims to provide an overview of all features and how to use them. Howev
 </details>
 
 * <details> <summary>Add hermielab.general.AnnotationsProcessor to your annotationsProcessors in the maven build settings </summary>
-
-    ```
-<build>
+```
+    <build>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -48,6 +47,7 @@ This wiki aims to provide an overview of all features and how to use them. Howev
                 </configuration>
             </plugin>
         </plugins>
-    </build>```
+    </build>
+```
  
 </details>
