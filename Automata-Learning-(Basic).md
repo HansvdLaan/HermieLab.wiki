@@ -9,17 +9,3 @@ In Automata Learning, models of a target system, often called  SUL (System Under
 A learning setup generally consists of a learner and a teacher. The leaner implements the learning algorithm that interrogates the teacher and reasons about the observed output. The teacher answers the learner. The teacher is either the SUL itself or more often an adapter to the SUL. This is because generally, the SUL has no interface to apply test cases for realizing queries. After each query, the program should reset to its original state (Very important, this is the cause of many "bugs").
 
 The learned models are Finite State Machines (FSMs). Currently, HermieLab supports learning 2 kinds FSMs, namely Deterministic Finite Automatons (DFAs) and Mealy Machines. Finite state machines (also known as finite automata) have been around even before the inception of software engineering. [Y] Using finite state models in the design and testing of software and hardware has been long established and is considered a standard practice today. A good example of a model based test tool is Graphwalker (....), a tool used by Spotify to test it's desktop and web player (XXXX). A lot has been written on FSMs, instead of explaining everything here I suggest you check out X, Y or Z.
-
-# Going a bit more in depth
-//TODO: Image with equivilance and membership queries
-
-The learning is done by the learner asking membership queries and equivalence queries to a teacher as to extract behavioral information and by successively refining its hypothesis automaton (the automaton which the learner believes models the SUL’s behavior) based on the answers. 
-
-A membership query tests whether a sequence of input symbols is accepted by the SUL and what output is generated.
-
-An equivalence query checks whether the tot nu toe gebouwde hypothesis automaton correctly represents the behaviour of the SUL and provides a counterexample if they are not equal. When they are equal, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. 
-
-
-
-# Challanges in practical applications
-There are 
