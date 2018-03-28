@@ -18,7 +18,8 @@ This wiki aims to provide an overview of all features and how to use them. Howev
         </dependency>
 </details>
 * Add the hermielab.general.AnnotationsProcessor to your annotationsProcessors in the maven build settings
-  <summary>Example how your build settings might look:</summary>
+<details>  
+<summary>Example how your build settings might look:</summary>
           
      <build>
         <plugins>
