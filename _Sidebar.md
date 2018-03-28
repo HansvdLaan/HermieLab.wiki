@@ -38,7 +38,7 @@
 
 [[Checkers]]
 
-#Advanced
+# Advanced
 [[Model Transformations]]
 
 [[Code Generation]]
