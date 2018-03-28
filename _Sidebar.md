@@ -3,13 +3,13 @@
 
 [[Introduction]]
 
+[[Quick Start]]
+
 [[Automata Learning]]
 
 [[Getting Started]]
 
 [[Features]]
-
-[[Music Box Example]]
 
 [[Examples]]
 
