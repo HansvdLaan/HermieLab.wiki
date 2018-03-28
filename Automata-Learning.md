@@ -1,6 +1,6 @@
 # How do we actually generate models?
 
-The Learning Setups HermieLab generates make use of a technique called Automata Learning to learn behavioral models.
+The Learning Setups HermieLab generates make use of a technique called Automata Learning to learn behavioral models. We will only summarise the basic concepts; a more detailed explanation and discussion can be found in [21].
 
 In Automata Learning, models of a target system, often called  SUL (System Under Learning) are created by active interaction with these systems and reasoning about the observed output behavior. This is done by constructing queries, which are sequences of input symbols from an alphabet that represents actions executable on the SUL, and answering these queries by means of actual execution. [X]
 
@@ -19,7 +19,7 @@ A membership query tests whether a sequence of input symbols is accepted by the 
 
 An equivalence query checks whether the tot nu toe gebouwde hypothesis automaton correctly represents the behaviour of the SUL and provides a counterexample if they are not equal. When they are equal, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. 
 
-A membership query tests whether a word is accepted by the target system, that is the word is in the target system’s automaton’s language. Membership queries have to be independent: two queries with the same word should always lead to the same state. An equivalence query checks the hypothesis automaton for language equivalence with respect to the system (i.e. the constructed automaton correctly represents the behaviour of the SUL) and provides a counterexample if they are not equal. When they are equal, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. 
+
 
 # Challanges in practical applications
 There are 
