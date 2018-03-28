@@ -7,6 +7,12 @@ This wiki aims to provide an overview of all features and how to use them. Howev
           
         <dependency>
             <groupId>hansvdlaan.hermielab</groupId>
+            <artifactId>annotations</artifactId>
+            <version>0.1-SNAPSHOT</version>
+        </dependency>
+
+        <dependency>
+            <groupId>hansvdlaan.hermielab</groupId>
             <artifactId>processor</artifactId>
             <version>0.1-SNAPSHOT</version>
         </dependency>
