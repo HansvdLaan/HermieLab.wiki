@@ -20,7 +20,7 @@
 
 [[Alphabet Annotations]]
 
-[[Util Annotations]]
+[[Utility Annotations]]
 
 [[Constraints]]
 
