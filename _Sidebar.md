@@ -34,11 +34,11 @@
 
 [[Adapter]]
 
-[[Injector]]
-
-[[Instance Manager]]
+[[Injector & [Instance Manager]]
 
 [[Checkers]]
+
+[[Other components]]
 
 # Advanced
 [[Default Parameter Generators]]
