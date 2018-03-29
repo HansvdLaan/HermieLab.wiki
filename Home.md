@@ -1,8 +1,9 @@
 Welcome to the HermieLab wiki!
 
-This wiki provides all the information needed to work with HermieLab, a framework for generating automata learning setups.  
+This wiki provides all the information needed to work with HermieLab, a framework for generating automata learning setups. With these setups, developers can automatically generate models describing your program's behavior. These models allow you to employ formal methods such as Model Based Testing (MBT) and Model Checking.
 
-To get started, you can have a look at the XXXX page, the XXXX and the XXXX. 
+To get started, you can have a look at the XXXX page, the XXXX. For more information about MBT check out [https://www.guru99.com/model-based-testing-tutorial.html](this tutorial)
+
 
 # HermieLab 
 
