@@ -5,7 +5,7 @@ This wiki provides all the information needed to work with HermieLab, a framewor
 To get started, you can XXXX(import this project into maven), follow the XXXX(tutorial) and read XXXX(a short explanation what automata learning is). After you're done you could try applying your knew knowledge on one of your own project's and set up automatic model-based regression testing with the help of XXX(GraphWalker).
 
 We admit that there are easier tasks in the world than learning HermieLab. Testing is a difficult field and the concepts 
-However, if you persevere you'll be rewarded. You'll become a developer who is able to able to employ the power of formal testing techniques, incorporate these techniques in your software and better tests in a much shorter amount of time. For more information about Model Based Testing check out [this tutorial](https://www.guru99.com/model-based-testing-tutorial.html)
+However, if you persevere you'll be rewarded. You'll become a developer who is able to able to employ the power of formal testing techniques, incorporate these techniques in your software and better test your software in a much shorter amount of time. For more information about Model Based Testing check out [this tutorial](https://www.guru99.com/model-based-testing-tutorial.html)
 
 
 # HermieLab 
