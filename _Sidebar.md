@@ -45,6 +45,8 @@
 
 [[GraphWalker Intergration]]
 
+[[NuSMV Intergration]]
+
 [[Model Transformations]]
 
 [[Code Generation]]
