@@ -41,8 +41,10 @@
 [[Checkers]]
 
 # Advanced
+[[Default Parameter Generators]]
+
+[[GraphWalker Intergration]]
+
 [[Model Transformations]]
 
 [[Code Generation]]
-
-[[GraphWalker Intergration]]
