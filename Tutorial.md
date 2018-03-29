@@ -11,3 +11,5 @@ Welcome! This tutorial was designed those who are completely new to the field of
 ### step 5: Run the experiment
 
 ### step 6: Set up a regression test
+
+### step 7: Prove your player works correctly
