@@ -10,5 +10,5 @@ However, if you persevere you'll be rewarded. You'll become a developer who is a
 
 # HermieLab 
 
-HermieLab started a bachelor thesis created by Hans van der Laan under the supervision of prof. Arend Rensink. The goal of this project was to use Automata Learning as a technique to learn behavioral models of GUI-based programs. Both intrigued by the results, we decided to work further on it. Almost a year of hard work, the HermieLab framework was born!
+HermieLab started a bachelor thesis created by Hans van der Laan under the supervision of prof. Arend Rensink. The goal of this project was to use Automata Learning as a technique to learn behavioral models of GUI-based programs. Both intrigued by the results, we decided to work further on it. Almost a year of hard work later, the HermieLab framework was born!
 
