@@ -2,7 +2,7 @@ Welcome to the HermieLab wiki!
 
 This wiki provides all the information needed to work with HermieLab, a framework for generating automata learning setups. With these setups, developers can automatically generate models describing your program's behavior. These models allow you to employ formal methods such as Model Based Testing (MBT) and Model Checking.
 
-To get started, you can XXXX(import this project into maven), follow the XXXX(tutorial) and read XXXX(a short explanation what automata learning is). 
+To get started, you can XXXX(import this project into maven), follow the XXXX(tutorial) and read XXXX(a short explanation what automata learning is). After you're done you could try applying your knew knowledge on one of your own project's and set up automatic model-based regression testing with the help of XXX(GraphWalker).
 
 We admit that there are easier tasks in the world than learning HermieLab. Testing is a difficult field and the concepts 
 However, if you persevere you'll be rewarded. You'll become a developer who is able to able to employ the power of formal testing techniques, incorporate these techniques in your software and better tests in a much shorter amount of time. For more information about Model Based Testing check out [this tutorial](https://www.guru99.com/model-based-testing-tutorial.html)
