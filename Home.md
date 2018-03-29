@@ -1,10 +1,10 @@
 Welcome to the HermieLab wiki!
 
-This wiki provides all the information needed to work with HermieLab. 
+This wiki provides all the information needed to work with HermieLab, a framework for generating automata learning setups.  
 
 To get started, you can have a look at the XXXX page, the XXXX and the XXXX. 
 
 # HermieLab 
 
-HermieLab started a bachelor thesis created by Hans van der Laan under the supervision of prof. Arend Rensink. Both intrigued by the results, we decided to work futher on it. Almost a year later, many discussions and many hair pulling because of the java reflection library later HermieLab was born!
+HermieLab started a bachelor thesis created by Hans van der Laan under the supervision of prof. Arend Rensink. Both intrigued by the results, we decided to work further on it. Almost a year later, many discussions and many hair pulling because of the java reflection library later HermieLab was born!
 
