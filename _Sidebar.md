@@ -9,6 +9,8 @@
 
 [[Getting Started]]
 
+[[Basic Tutorial]]
+
 [[Features]]
 
 [[Examples]]
