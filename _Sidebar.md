@@ -1,15 +1,13 @@
 # Overview
 [[Home]]
 
-[[Introduction]]
+[[Getting Started]]
+
+[[Tutorial]]
 
 [[Automata Learning (Basic)]]
 
 [[Automata Learning (Advanced)]]
-
-[[Getting Started]]
-
-[[Basic Tutorial]]
 
 [[Features]]
 
