@@ -23,5 +23,7 @@ The abstract input and abstract output alphabets need to be a suitable abstracti
 ### Realizing equivalence queries:
 Realizing equivalence queries through testing is typically unrealistic, in particular when learning a black-box system. In practice, equivalence queries will have to be approximated using membership queries. 
 
+
+
 Due to equivalence queries having to be approximated through membership queries, black-box active learning in practice is inherently neither correct nor complete. Without assuming extra knowledge, e.g. about the number of states of the system under learning the possibility of not having tested extensively enough will always remain and the model could have incorrect or missing states and transitions.
 
