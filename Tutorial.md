@@ -2,14 +2,14 @@ Welcome! This tutorial was designed those who are completely new to the field of
 
 ## step 1: installing HermieLab
 
-# step 2: download the Music Box Example
+## step 2: download the Music Box Example
 
-# step 3: annotate
+## step 3: annotate
 
-# step 4: generate the setup
+## step 4: generate the setup
 
-# step 5: run the experiment
+## step 5: run the experiment
 
-# step 6: set up a regression test
+## step 6: set up a regression test
 
-# step 7: prove your player works correctly
+## step 7: prove your player works correctly
