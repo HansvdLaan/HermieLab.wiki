@@ -1,6 +1,9 @@
 # How do we actually generate models?
 To start learning behavioral models, it's useful to know a bit more about the techniques behind it. The learning setups HermieLab generates make use of a technique called automata learning. In this wiki, we will only summarise the basic concepts; a more detailed explanation and discussion can be found in [1].
 
+&nbsp;
+&nbsp;
+&nbsp;
 
 ![Image of a Basic System Under Learning (SUL)](https://imgur.com/r6RwjCi.png)
 Figure 1: Basic System Under Learning (SUL)
