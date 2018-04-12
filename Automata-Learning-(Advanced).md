@@ -9,6 +9,10 @@ A membership query tests whether a sequence of input symbols is accepted by the 
 
 An equivalence query checks whether the as yet constructed hypothesis automaton correctly represents the behavior of the SUL and provides a counterexample if they are not equal. When they are equal, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. 
 
+//TODO: Explain Setup
+
+//TODO: Explain abstract/concrete alphabets
+
 # Examples of automata learning in practice
 Automata learning has been applied create behavioral models for a plenitude of systems. Below a few examples can be found, more can be found in [X].
 * Web applications [X]
