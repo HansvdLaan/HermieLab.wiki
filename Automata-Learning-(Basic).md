@@ -6,7 +6,7 @@ Figure 1: Basic System Under Learning (SUL)
 
 In Automata Learning, models of a target system, often called SUL (System Under Learning) are created by active interaction with them and reasoning about the observed output behavior. This is done by constructing queries, which are sequences of input symbols from an input alphabet that represents actions executable on the SUL, and answering these queries by means of actual execution. [2]
 
-In Figure 1, an example System Under Learning is shown. The SUL is a small GUI-Program with one button and a circle which can change color. The program is started by calling it's 'main()' function. Initially when the program starts, the circle is red. Whenever the user presses the button a 'press()' function is called, turning the circle green. If the user then drags the button a 'drag()' function is called which paints the circle yellow. When the user releases the button, a 'release()' function is called, painting the circle red. The program contains a 'reset()' function which can reset the program.
+In Figure 1, an example SUL is shown. The SUL is a small GUI-Program with one button and a circle which can change color. The program is started by calling it's 'main()' function. Initially when the program starts, the circle is red. Whenever the user presses the button a 'press()' function is called, turning the circle green. If the user then drags the button a 'drag()' function is called which paints the circle yellow. When the user releases the button, a 'release()' function is called, painting the circle red. The program contains a 'reset()' function which can reset the program.
 
 ![Image of a Basic Learning Setup](https://imgur.com/LZZB3Wc.png)
 
