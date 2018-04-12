@@ -11,7 +11,7 @@ Now going a bit more in depth, the learning is done by the Learner asking 2 diff
 
 A membership query tests whether a sequence of input symbols is accepted by the SUL and what output is generated.
 
-An equivalence query checks whether the as yet constructed hypothesis automaton correctly represents the behavior of the SUL and provides a counterexample if they are not equal. When they are equal, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. 
+An equivalence query checks whether the hypothesis automaton constructed up till now correctly represents the behavior of the SUL. If it does, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. If it doesn't, a counter example is generated and the learning process continues.
 
 # Examples of automata learning in practice
 Automata learning has been applied create behavioral models for a plenitude of systems. Below a few examples can be found, more can be found in [X].
