@@ -1,22 +1,22 @@
 
-# Going a bit more in depth
+# Going a bit more in-depth
 
+![Learning Setup](https://imgur.com/ZUZxZtQ)
 
-Now going a bit more in depth, the learning is done by the learner asking membership queries and equivalence queries to a teacher as to extract behavioral information and by successively refining its hypothesis automaton (the automaton which the learner believes models the SUL’s behavior) based on the answers. 
+Now going a bit more in depth, the learning is done by the Learner asking 2 different types of queries to the Teacher: membership and equivalence queries. With the answers on these queries, the Learner can extract behavioral information about the SUL and refine its hypothesis automaton (the automaton which the learner believes models the SUL’s behavior).
 
 A membership query tests whether a sequence of input symbols is accepted by the SUL and what output is generated.
 
 An equivalence query checks whether the as yet constructed hypothesis automaton correctly represents the behavior of the SUL and provides a counterexample if they are not equal. When they are equal, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. 
 
-
-
 # Challenges in practical applications
-There are six main challenges which one faces when using active automata learning to learn real-world systems [10] [21]. 
+There are six main challenges which one faces when using active automata learning to learn real-world systems (partly inspired by [10] [21]).
+ 
 ### Interacting with real systems:
 Queries consisting of abstract input symbols have to be translated to queries consisting of concrete input symbols. Furthermore, an interface to apply these queries on the SUL and observe their results has to be established. 
 ### Input applicability:
 ### Quantity of required membership queries:
-Small learning experiments generally require only a few hundred membership queries, however learning real-world  systems often requires several orders of magnitude more [10]. EX: Case learning A piece of Embedded Control Software of printers and copiers cost around 30.000.000 membership queries. Additionally, the speed of which the experimental simulation test environments can process membership queries is much faster than that of realistic test environments, in which a query could cost as much as a second or a minute to be fully answered. 
+Small learning experiments generally require only a few hundred membership queries, however learning real-world systems often requires several orders of magnitude more [10]. EX: Case learning A piece of Embedded Control Software of printers and copiers cost around 30.000.000 membership queries. Additionally, the speed of which the experimental simulation test environments can process membership queries is much faster than that of realistic test environments, in which a query could cost as much as a second or a minute to be fully answered. 
 ### Independence of queries:
 Queries have to be independent. To achieve independence SULs might require to be reset, which can be a very time expensive task, especially for server-based systems or systems interacting with databases.
 ### Parameter and value domains:
