@@ -3,7 +3,7 @@ To start learning behavioral models, it's useful to know a bit more about the te
 
 ![Image of a Basic System Under Learning (SUL)](https://imgur.com/kB6auZf.png)
 
-In Automata Learning, models of a target system, often called SUL (System Under Learning) are created by active interaction with them and reasoning about the observed output behavior. This is done by constructing queries, which are sequences of input symbols from an alphabet that represents actions executable on the SUL, and answering these queries by means of actual execution. [2]
+In Automata Learning, models of a target system, often called SUL (System Under Learning) are created by active interaction with them and reasoning about the observed output behavior. This is done by constructing queries, which are sequences of input symbols from an input alphabet that represents actions executable on the SUL, and answering these queries by means of actual execution. [2]
 
 //TODO: Image of Basic Learning Setup
 
