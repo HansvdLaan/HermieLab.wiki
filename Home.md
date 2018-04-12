@@ -9,5 +9,5 @@ We admit that there are easier tasks in the world than learning automata learnin
 
 # HermieLab 
 
-HermieLab started a bachelor thesis created by Hans van der Laan under the supervision of prof. [Arend Rensink](http://wwwhome.ewi.utwente.nl/~rensink/). The goal of this project was to use Automata Learning as a technique to learn behavioral models of GUI-based programs. Both intrigued by the results, we decided to work further on it. Almost a year of hard work later, the HermieLab framework was born!
+HermieLab started a bachelor thesis created by Hans van der Laan under the supervision of prof. [Arend Rensink](http://wwwhome.ewi.utwente.nl/~rensink/). The goal of this project was to use automata learning as a technique to learn behavioral models of GUI-based programs. Both intrigued by the results, we decided to work further on it. Almost a year of hard work later, the HermieLab framework was born!
 
