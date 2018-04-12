@@ -1,17 +1,17 @@
 
 # Going a bit more in depth
-//TODO: Image with equivilance and membership queries
 
-The learning is done by the learner asking membership queries and equivalence queries to a teacher as to extract behavioral information and by successively refining its hypothesis automaton (the automaton which the learner believes models the SUL’s behavior) based on the answers. 
+
+Now going a bit more in depth, the learning is done by the learner asking membership queries and equivalence queries to a teacher as to extract behavioral information and by successively refining its hypothesis automaton (the automaton which the learner believes models the SUL’s behavior) based on the answers. 
 
 A membership query tests whether a sequence of input symbols is accepted by the SUL and what output is generated.
 
-An equivalence query checks whether the tot nu toe gebouwde hypothesis automaton correctly represents the behaviour of the SUL and provides a counterexample if they are not equal. When they are equal, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. 
+An equivalence query checks whether the as yet constructed hypothesis automaton correctly represents the behavior of the SUL and provides a counterexample if they are not equal. When they are equal, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. 
 
 
 
-# Challanges in practical applications
-There are five main challenges which one faces when using active automata learning to learn real-world systems [10] [21]. 
+# Challenges in practical applications
+There are six main challenges which one faces when using active automata learning to learn real-world systems [10] [21]. 
 ### Interacting with real systems:
 Queries consisting of abstract input symbols have to be translated to queries consisting of concrete input symbols. Furthermore, an interface to apply these queries on the SUL and observe their results has to be established. 
 ### Input applicability:
@@ -23,7 +23,6 @@ Queries have to be independent. To achieve independence SULs might require to be
 The abstract input and abstract output alphabets need to be a suitable abstraction of concrete system alphabet. However, since concrete system alphabet -> all possible actions with all possible parameters and all possible. As a consequence, infinite alphabets.
 ### Realizing equivalence queries:
 Realizing equivalence queries through testing is typically unrealistic, in particular when learning a black-box system. In practice, equivalence queries will have to be approximated using membership queries. 
-
 
 Due to equivalence queries having to be approximated through membership queries, black-box active learning in practice is inherently neither correct nor complete. Without assuming extra knowledge, e.g. about the number of states of the system under learning the possibility of not having tested extensively enough will always remain and the model could have incorrect or missing states and transitions.
 
