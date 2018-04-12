@@ -10,7 +10,7 @@ In Figure 1, an example SUL is shown. The SUL is a small GUI-Program with one bu
 
 ![Image of a Basic Learning Setup](https://imgur.com/LZZB3Wc.png)
 
-A learning setup generally consists of a learner and a teacher. The leaner implements the learning algorithm that interrogates the teacher and reasons about the observed output. The teacher answers the learner. The teacher is either the SUL itself or more often an adapter to the SUL. This is because generally, the SUL has no interface to apply test cases for realizing queries. After each query, the program should reset to its original state (Very important, this is the cause of many "bugs").
+A learning setup generally consists of a Learner and a Teacher. It is the Leaner who interrogates the Teacher and reasons about the observed output. The Teacher answers the learner. The Teacher is either the SUL itself or more often an adapter to the SUL. This is because generally, the SUL has no interface to apply test cases for realizing queries. After each query, the program should reset to its original state (Very important, this is the cause of many "bugs").
 
 If we take our example SUL again, this means that we have an adapter which can fire the 'start()', 'press()', 'drag()', 'release()' and 'reset()' functions of the GUI-Program and which can observe the color of the circle. 
 
