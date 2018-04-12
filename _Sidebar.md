@@ -43,9 +43,9 @@
 # Advanced
 [[Default Parameter Generators]]
 
-[[Model Checker Intergration]]
+[[GraphWalker Intergration]]
 
-[[NuSMV Intergration]]
+[[Model Checker Intergration]]
 
 [[Model Transformations]]
 
