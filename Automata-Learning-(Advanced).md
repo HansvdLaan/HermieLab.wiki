@@ -16,7 +16,7 @@ An equivalence query checks whether the as yet constructed hypothesis automaton 
 # Examples of automata learning in practice
 Automata learning has been applied create behavioral models for a plenitude of systems. Below a few examples can be found, more can be found in [X].
 * Web applications [X]
-* Communication Protocol entities [X]
+* Communication Protocol entities [X] (TSP)
 * CTI systems [X]
 * The new biometric European passport [X]
 * Botnets [X]
