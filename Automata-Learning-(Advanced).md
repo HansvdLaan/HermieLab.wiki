@@ -1,7 +1,7 @@
 
 # Going a bit more in-depth
 
-![Learning Setup](https://imgur.com/Rp59SBk.png)
+![Learning Setup](https://imgur.com/nTx4trk.png)
 
 Now going a bit more in-depth, TODO: Explain Mapper + Abstract/Concrete Alphabets.
 
