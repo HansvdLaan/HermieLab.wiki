@@ -5,6 +5,7 @@ To start learning behavioral models, it's useful to know a bit more about the te
 
 In Automata Learning, models of a target system, often called SUL (System Under Learning) are created by active interaction with them and reasoning about the observed output behavior. This is done by constructing queries, which are sequences of input symbols from an input alphabet that represents actions executable on the SUL, and answering these queries by means of actual execution. [2]
 
+On the image above, we an example System Under Learning is shown. The SUL is a small JavaFX GUI-Program with one button and a circle which can change color. Initially, the circle is red. Whenever the user presses the button, the circle becomes green. If the user then continues to drag the button the circle becomes yellow. When the user releases the button, the circle becomes red again.
 ![Image of a Basic Learning Setup](https://imgur.com/LZZB3Wc.png)
 
 A learning setup generally consists of a learner and a teacher. The leaner implements the learning algorithm that interrogates the teacher and reasons about the observed output. The teacher answers the learner. The teacher is either the SUL itself or more often an adapter to the SUL. This is because generally, the SUL has no interface to apply test cases for realizing queries. After each query, the program should reset to its original state (Very important, this is the cause of many "bugs").
