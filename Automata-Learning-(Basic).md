@@ -1,6 +1,7 @@
 # How do we actually generate models?
 To start learning behavioral models, it's useful to know a bit more about the techniques behind it. The learning setups HermieLab generates make use of a technique called automata learning. In this wiki, we will only summarise the basic concepts; a more detailed explanation and discussion can be found in [1].
 
+## Automata Learning 
 ![Image of a Basic System Under Learning (SUL)](https://imgur.com/r6RwjCi.png)
 Figure 1: Basic System Under Learning (SUL)
 
@@ -8,7 +9,7 @@ In Automata Learning, models of a target system, often called a SUL (System Unde
 
 In Figure 1, an example SUL is shown. We have a small GUI-Program with one button and a circle which can change color. The program can be started by calling it's 'main()' function. When the program starts, the circle is red. Whenever the user presses the button a 'press()' function is called, turning the circle green. If the user then drags the button a 'drag()' function is called which paints the circle yellow. When the user releases the button, a 'release()' function is called, painting the circle red. The program contains a 'reset()' function which can reset the program.
 
-&nbsp;
+## Learning Setups
 
 ![Image of a Basic Learning Setup](https://imgur.com/LZZB3Wc.png)
 Figure 2: Basic Learning Setup
@@ -17,6 +18,7 @@ A learning setup generally consists of 2 components: a Learner and a Teacher. Th
 
 If we take our example SUL again, this means that we have 2 things. First, we have a Learner who will generate queries based on some learning algorithm. Secondly, we have a Teacher which can fire the 'start()', 'press()', 'drag()', 'release()' and 'reset()' functions of the GUI-Program and which can observe the color of the circle. When we want to learn a model of the SUL, the Learner will generate queries consisting of 'press()', 'release()' and 'drag()' to get an idea how the SUL works. The Teacher will be given these queries and execute the functions contained in this query. When he has executed all the functions in a query it gets the color of the circle, reports it back the Learner and resets the SUL. When the Learner thinks it has successfully learned the model, it performs a 'check' with the teacher who will either confirm he has correctly learned the SUL or it will give him a counterexample showing why the model is wrong and the Learner. When this happens will continue the learning process (More about this 'check' is explained in [Advanced](https://github.com/HansvdLaan/HermieLab/wiki/Automata-Learning-%28Advanced%29)).
 
+## Learned Models
 //TODO: Image of a Mealy Machine and DFA of the example System.
 
 The learned models are Finite State Machines (FSMs). Currently, HermieLab supports learning 2 kinds of FSMs, namely Deterministic Finite Automatons (DFAs) and Mealy Machines. Finite State Machines have been around even before the inception of software engineering. [Y] Using finite state models in the design and testing of software and hardware has been long established and is considered a standard practice today. A good example of a model based test tool is [GraphWalker](http://graphwalker.github.io/), a tool used by Spotify to test it's desktop and web player. A lot has been written on FSMs, instead of explaining everything here I suggest you check out X, Y or Z.
