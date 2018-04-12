@@ -1,7 +1,7 @@
 
 # Going a bit more in-depth
 
-![Learning Setup](https://imgur.com/a/kFZqT.png)
+![Learning Setup](https://imgur.com/Rp59SBk.png)
 
 //TODO: Explain Setup
 
