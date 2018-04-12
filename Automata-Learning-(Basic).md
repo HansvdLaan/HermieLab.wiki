@@ -2,13 +2,17 @@
 To start learning behavioral models, it's useful to know a bit more about the techniques behind it. The Learning Setups HermieLab generates make use of a technique called Automata Learning. In this wiki, we will only summarise the basic concepts; a more detailed explanation and discussion can be found in [1].
 
 ![Image of a Basic System Under Learning (SUL)](https://imgur.com/r6RwjCi.png)
+Figure 1: Basic System Under Learning (SUL)
 
 In Automata Learning, models of a target system, often called SUL (System Under Learning) are created by active interaction with them and reasoning about the observed output behavior. This is done by constructing queries, which are sequences of input symbols from an input alphabet that represents actions executable on the SUL, and answering these queries by means of actual execution. [2]
 
-On the image above, we an example System Under Learning is shown. The SUL is a small JavaFX GUI-Program with one button and a circle which can change color. Initially, the circle is red. Whenever the user presses the button, the circle becomes green. If the user then continues to drag the button the circle becomes yellow. When the user releases the button, the circle becomes red again.
+In Figure 1, an example System Under Learning is shown. The SUL is a small GUI-Program with one button and a circle which can change color. The program is started by calling it's 'main()' function. Initially when the program starts, the circle is red. Whenever the user presses the button a 'press()' function is called, turning the circle green. If the user then drags the button a 'drag()' function is called which paints the circle yellow. When the user releases the button, a 'release()' function is called, painting the circle red. The program contains a 'reset()' function which can reset the program.
+
 ![Image of a Basic Learning Setup](https://imgur.com/LZZB3Wc.png)
 
 A learning setup generally consists of a learner and a teacher. The leaner implements the learning algorithm that interrogates the teacher and reasons about the observed output. The teacher answers the learner. The teacher is either the SUL itself or more often an adapter to the SUL. This is because generally, the SUL has no interface to apply test cases for realizing queries. After each query, the program should reset to its original state (Very important, this is the cause of many "bugs").
+
+If we take our example SUL again, this means that we have an adapter which can fire the 'start()', 'press()', 'drag()', 'release()' and 'reset()' functions of the GUI-Program and which can observe the color of the circle. 
 
 //TODO: Image of a Mealy Machine and DFA of the example System.
 
