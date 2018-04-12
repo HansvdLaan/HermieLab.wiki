@@ -29,4 +29,4 @@ When the Learner thinks it has successfully learned the model, it performs a 'ch
 
 The models we learn are Finite State Machines (FSMs). Currently, HermieLab supports learning 2 kinds of FSMs, namely Deterministic Finite Automatons (DFAs) and Mealy Machines. Finite State Machines have been around even before the inception of software engineering. A lot has been written on FSMs, instead of explaining everything here I suggest you check out X, Y or Z. [Y] 
 
-Using finite state models in the design and testing of software and hardware has been long established and is considered a standard practice today. A good example of a model based test tool is [GraphWalker](http://graphwalker.github.io/), a tool used by Spotify to test it's desktop and web player. 
+Using finite state models in the design and testing of software and hardware has been long established and is considered a standard practice today. A good example of a model based testing framework is [GraphWalker](http://graphwalker.github.io/), an framework used by Spotify to test it's desktop and web player. 
