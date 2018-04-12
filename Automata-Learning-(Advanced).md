@@ -3,11 +3,13 @@
 
 ![Learning Setup](https://imgur.com/ZUZxZtQ.png)
 
-Now going a bit more in depth, the learning is done by the Learner asking 2 different types of queries to the Teacher: membership and equivalence queries. With the answers on these queries, the Learner can extract behavioral information about the SUL and refine its hypothesis automaton (the automaton which the learner believes models the SUL’s behavior).
+Now going a bit more in depth, the learning is done by the Learner asking 2 different types of queries to the Teacher: membership and equivalence queries. With the answers to these queries, the Learner can extract behavioral information about the SUL and refine its hypothesis automaton (the automaton which the learner believes models the SUL’s behavior).
 
 A membership query tests whether a sequence of input symbols is accepted by the SUL and what output is generated.
 
 An equivalence query checks whether the as yet constructed hypothesis automaton correctly represents the behavior of the SUL and provides a counterexample if they are not equal. When they are equal, the learning procedure is successfully completed, and the generated model correctly describes the SUL’s behavior. 
+
+
 
 # Challenges in practical applications
 There are six main challenges which one faces when using active automata learning to learn real-world systems (partly inspired by [10] [21]).
