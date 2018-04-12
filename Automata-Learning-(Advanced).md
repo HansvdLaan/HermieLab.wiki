@@ -3,7 +3,7 @@
 
 ![Learning Setup](https://imgur.com/Rp59SBk.png)
 
-Now going a bit more in-depth, //Explain Mapper + Abstract/Concrete Alphabets.
+Now going a bit more in-depth, TODO: Explain Mapper + Abstract/Concrete Alphabets.
 
 Furthermore the learning is done by the Learner asking 2 different types of queries to the Teacher: membership and equivalence queries. With the answers to these queries, the Learner can extract behavioral information about the SUL and refine its hypothesis automaton (the automaton which the learner believes models the SUL’s behavior).
 
