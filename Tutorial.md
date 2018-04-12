@@ -6,7 +6,7 @@ In this tutorial, we will create a behavioral model of a simple music player. If
 
 ## step 2: Checkout the Music Box Example
 
-## step 3: Annotate all the Things!
+## step 3: Annotate all the things!
 
 ## step 4: Generate the setup
 
