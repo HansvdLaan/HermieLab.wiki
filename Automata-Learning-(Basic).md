@@ -1,7 +1,7 @@
 # How do we actually generate models?
 To start learning behavorial models, it's usefull to know a bit more about the techniques behind it. The Learning Setups HermieLab generates make use of a technique called Automata Learning. In this wiki, we will only summarise the basic concepts; a more detailed explanation and discussion can be found in [1].
 
-In Automata Learning, models of a target system, often called  SUL (System Under Learning) are created by active interaction with them and reasoning about the observed output behavior. This is done by constructing queries, which are sequences of input symbols from an alphabet that represents actions executable on the SUL, and answering these queries by means of actual execution. [1]
+In Automata Learning, models of a target system, often called  SUL (System Under Learning) are created by active interaction with them and reasoning about the observed output behavior. This is done by constructing queries, which are sequences of input symbols from an alphabet that represents actions executable on the SUL, and answering these queries by means of actual execution. [2]
 
 //TODO: Image of Basic Learning Setup
 
