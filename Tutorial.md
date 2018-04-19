@@ -180,7 +180,7 @@ A small explanation about the generated classes and components:
 * The experiments file contains all information regarding the experiments. Namely, it contains the experiment ID, which kind of automaton we're going to learn, which oracles are going to be used and the experiments input alphabet. 
 * The mappings file contains information on how to map abstract symbols to concrete symbols and vice versa.
 
-Now we're almost ready to perform the learning experiment, they`re just a few manual tweaks necessary before we can start.
+Now we're almost ready to perform the learning experiment, they're just a few manual tweaks necessary before we can start.
 The `quitpushed()`, `rhythmPushed()` and `songPushed()` functions are lacking arguments. This is because in step 4 we didn't specify any parameters for these functions. Since ActionEvent argument doesn't effect the workings of the function at all, we can just use null as a parameter for now. Next time, we can \\TODO to prevent this.
 
 
