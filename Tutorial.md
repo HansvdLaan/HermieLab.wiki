@@ -74,7 +74,7 @@ Note how we have set the outputID to "state". This is because we don't want to o
 ```java
 @OutputFunction(ID = "state")
 public String getState() {
-    return state.getValue().toString();
+    //code
 }
 ```
 
