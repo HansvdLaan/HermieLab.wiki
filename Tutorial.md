@@ -8,7 +8,7 @@ See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Start
 ## step 2: Download the Music Box Example
 //TODO: Add image of Music Box Example
 
-Download the [https://github.com/HansvdLaan/HermieLab-MusicBoxExample](Example).
+Download the [Music Box Example](https://github.com/HansvdLaan/HermieLab-MusicBoxExample).
 
 During this tutorial, we're going to learn a behavorial model of a simple music player. 
 
