@@ -16,6 +16,8 @@ During this tutorial, we're going to learn a behavorial model of a simple music 
 See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Started).
 
 ## step 4: Annotate all the things!
+As a model, we want to capture which actions lead to which state of the music box. Given a certain combination of button presses, for example Song, Song, Rhythmn we want to know in which state the Music Box is.
+
 
 
 ## step 5: Generate the setup
