@@ -85,7 +85,9 @@ Congratulations, we have now provided all information our learning setup needs t
 ## step 5: Generate the setup
 To generate the setup, we have to perform 2 steps. First, we have to generate a settings file containing all the information necessary to generate the setup. Secondly we have to generate the components from this settings file. This can be done using annotation Processors. 
 
-First, add the `hermielab.processor.AnnotationsProcessor` to your annotations processors. Your POM then should look like this:
+First, add the `hermielab.processor.AnnotationsProcessor` to your annotations processors. 
+<details>
+<summary>Your POM then should look like this:</summary>
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
@@ -158,6 +160,7 @@ First, add the `hermielab.processor.AnnotationsProcessor` to your annotations pr
     </dependencies>
 </project>
 ```
+</details>
 ## step 6: Run the experiment
 
 ## step 7: Set up a regression test
