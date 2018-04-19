@@ -78,6 +78,10 @@ public String getState() {
 }
 ```
 
+Now the learner knows that it should call this method to observe the state of the program.
+
+Congratulations, we have now provided all information our learning setup needs to succesfully learn a model of our program. We can now start generating the setup!
+
 ## step 5: Generate the setup
 
 ## step 6: Run the experiment
