@@ -17,6 +17,7 @@ See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Start
 
 ## step 4: Annotate all the things!
 
+
 ## step 5: Generate the setup
 
 ## step 6: Run the experiment
@@ -25,3 +26,5 @@ See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Start
 
 ## step 8: Prove your player works correctly
 TBA
+
+## extra: Learn how to play a song
