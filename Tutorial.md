@@ -33,7 +33,7 @@ First, we need to indicate what kind of model we want to learn and how the learn
 @Start(automaton = "MealyMachine")
 @Override
 public void start(Stage primaryStage) throws Exception { 
-    [...] 
+    // 
 }
 ```
 
