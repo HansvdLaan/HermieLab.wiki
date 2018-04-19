@@ -3,6 +3,7 @@ Welcome! This tutorial was designed those who are completely new to the field of
 In this tutorial, we will create a behavioral model of a simple music player. If you haven't got any experience with automata learning, please first read this [short introduction](https://github.com/HansvdLaan/HermieLab/wiki/Automata-Learning-%28Basic%29). At the end of this tutorial, you'll understand the HermieLab and will be able to use it effectively in your projects.
 
 ## step 1: Install HermieLab
+see [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Started)
 
 ## step 2: Checkout the Music Box Example
 
