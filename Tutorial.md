@@ -69,7 +69,14 @@ public void quitPushed(ActionEvent actionEvent) {
 }
 ```
 
-Note how we have set the outputID to "state". This is because we don't want to observe the output of this function (which isn't possible anyway) but instead observe the state of the Music Box. Annotate the 
+Note how we have set the outputID to "state". This is because we don't want to observe the output of this function but instead observe the state of the Music Box. outputID tells the learner which method to call whenever this function has been executed to observe the state of the program. Annotate the `getState()` function in the Controller.
+
+```java
+@OutputFunction(ID = "state")
+public String getState() {
+    return state.getValue().toString();
+}
+```
 
 ## step 5: Generate the setup
 
