@@ -18,6 +18,12 @@ See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Start
 ## step 4: Annotate all the things!
 As a model, we want to capture which actions lead to which state of the music box. Given a certain combination of button presses, for example Song, Song, Rhythmn we want to know in which state the Music Box is.
 
+To generate a learner setup which can learn this model, we need to provide it with 5 critical pieces of information. We need to indicate ... 
+1. which kind model we want it to learn (DFA/Mealy Machine),
+2. how the Learner can start the program,
+3. how the Learner can reset the program,
+4. which methods the learner should use as inputs of the model,
+5. from which methods the outputs should be captured.
 
 
 ## step 5: Generate the setup
