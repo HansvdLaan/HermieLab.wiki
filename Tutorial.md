@@ -23,7 +23,7 @@ To generate a learner setup which can learn this model, we need to provide it wi
 2. how the Learner can start the program,
 3. how the Learner can reset the program,
 4. which methods the learner should use as inputs of the model,
-5. from which methods the outputs should be captured.
+5. how we want to measure the effects of the method (output of the method, what state the program is in, etc.)
 
 We will provide this information to the learning setup and it's different components through annotations. Let's start!
 
