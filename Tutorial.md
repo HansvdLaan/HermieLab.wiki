@@ -46,9 +46,9 @@ public void reset(){
 }
 ```
 
-
-
 Often applications don't have such a handy function and some parts have to be reset manually. For more information how to do this, please take a look at the adapter documentation //TODO Link.
+
+Lastly, we will indicate which methods the learner should use as inputs of the model and how we want to measure the effects of the method. Whenever a button is pressed in a JavaFX application, a pressed event is generated and it will be captured by the event handlers of these buttons. 
 
 
 ## step 5: Generate the setup
