@@ -172,6 +172,15 @@ Swap out the first annotation processor with the other annotation processor:
 ## step 6: Create and run the experiment
 Create a new package called experiment and move the `Experiment`, `ApplicationAdapter`, `ApplicationInjector` and the 3 generated xml files from the hermielab package to this new package. This is to prevent the generated code being removed after you recompile the project.
 
+A small explanation about the generated classes and components:
+* Experiment is a dummy experiment. It will start a learning experiment with some pre-determined variables and print out the learned model to the console. The model will be printed in DOT format, to visualize DOT files, one can use tools such as GraphViz, JUNG or this [online viewer](http://www.webgraphviz.com/). For more information about experiments, please refer to //TODO
+* ApplicationInjector is a component which makes sure all classes which are of interested to the experiment can be accessed at any point in time. For more information regarding Injectors, please refer to //TODO.
+* The Adapter is a component which allows the Learner to communicate with our SUT. For more information about the adapter, please refer to //TODO.
+* The checkers file contains information necessary for the checker. To see an example where the checker is needed, please try out //TODO.
+* The experiments file contains all information regarding the experiments. Namely, it contains the experimentID, which kind of automaton we're going to learn, which oracles are going to be used and the experiments input alphabet. 
+* The mappings file contains information on how to map abstract symbols to concrete symbols and visa versa.
+The generated XML-files aren't interesting to us at the moment, you do not have to look at them.
+
 
 
 ## step 7: Set up a regression test
