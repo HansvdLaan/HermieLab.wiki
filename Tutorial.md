@@ -7,14 +7,15 @@ See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Start
 
 ## step 2: Checkout the Music Box Example
 
+## step 3: Add maven dependencies
 
-## step 3: Annotate all the things!
+## step 4: Annotate all the things!
 
-## step 4: Generate the setup
+## step 5: Generate the setup
 
-## step 5: Run the experiment
+## step 6: Run the experiment
 
-## step 6: Set up a regression test
+## step 7: Set up a regression test
 
-## step 7: Prove your player works correctly
+## step 8: Prove your player works correctly
 TBA
