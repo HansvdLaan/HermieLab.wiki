@@ -83,7 +83,81 @@ Now the learner knows that it should call this method to observe the state of th
 Congratulations, we have now provided all information our learning setup needs to successfully learn a model of our program. We can start generating the setup!
 
 ## step 5: Generate the setup
+To generate the setup, we have to perform 2 steps. First, we have to generate a settings file containing all the information necessary to generate the setup. Secondly we have to generate the components from this settings file. This can be done using annotation Processors. 
 
+First, add the `hermielab.processor.AnnotationsProcessor` to your annotations processors. Your POM then should look like this:
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>groupId</groupId>
+    <artifactId>MusicBoxExample</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <properties>
+        <graphwalker.version>3.4.2</graphwalker.version>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    </properties>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.6.1</version>
+                <configuration>
+                    <source>1.8</source>
+                    <target>1.8</target>
+                    <encoding>UTF-8</encoding>
+                    <showWarnings>true</showWarnings>
+                    <annotationProcessors>
+                        <annotationProcessor>hermielab.processor.AnnotationsProcessor</annotationProcessor>
+                    </annotationProcessors>
+                </configuration>
+
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-resources-plugin</artifactId>
+                <version>3.0.2</version>
+                <configuration>
+                    <encoding>UTF-8</encoding>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+    <dependencies>
+
+        <!-- For the annotations -->
+        <dependency>
+            <groupId>hansvdlaan.hermielab</groupId>
+            <artifactId>annotations</artifactId>
+            <version>0.1-SNAPSHOT</version>
+        </dependency>
+
+        <!-- For the annotation proccessors generating the settings file and
+        the learning setups -->
+        <dependency>
+            <groupId>hansvdlaan.hermielab</groupId>
+            <artifactId>processor</artifactId>
+            <version>0.1-SNAPSHOT</version>
+        </dependency>
+
+        <!-- For the learning setups -->
+        <dependency>
+            <groupId>hansvdlaan.hermielab</groupId>
+            <artifactId>core</artifactId>
+            <version>0.1-SNAPSHOT</version>
+        </dependency>
+
+    </dependencies>
+</project>
+```
 ## step 6: Run the experiment
 
 ## step 7: Set up a regression test
