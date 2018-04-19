@@ -37,7 +37,7 @@ public void start(Stage primaryStage) throws Exception {
 }
 ```
 
-Now we will indicate how the Learner can reset this program. In this demo example we have included a `reset()` method for convenience. Annotate the `reset()` method with `PostQuery()`. This tells the Learner that this method should be executed after every Query.
+Now we will indicate how the Learner can reset this program. In this demo example we have included a `reset()` method for convenience. Annotate the `reset()` method with `@PostQuery()`. This tells the Learner that this method should be executed after every query.
 
 ```java
 @PostQuery()
@@ -45,6 +45,7 @@ public void reset(){
     // code
 }
 ```
+
 
 
 Often applications don't have such a handy function and some parts have to be reset manually. For more information how to do this, please take a look at the adapter documentation //TODO Link.
