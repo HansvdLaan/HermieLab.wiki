@@ -177,10 +177,11 @@ A small explanation about the generated classes and components:
 * ApplicationInjector is a component which makes sure all classes which are of interested to the experiment can be accessed at any point in time. For more information regarding Injectors, please refer to //TODO.
 * The Adapter is a component which allows the Learner to communicate with our SUT. For more information about the adapter, please refer to //TODO.
 * The checkers file contains information necessary for the checker. To see an example where the checker is needed, please try out //TODO.
-* The experiments file contains all information regarding the experiments. Namely, it contains the experimentID, which kind of automaton we're going to learn, which oracles are going to be used and the experiments input alphabet. 
-* The mappings file contains information on how to map abstract symbols to concrete symbols and visa versa.
+* The experiments file contains all information regarding the experiments. Namely, it contains the experiment ID, which kind of automaton we're going to learn, which oracles are going to be used and the experiments input alphabet. 
+* The mappings file contains information on how to map abstract symbols to concrete symbols and vice versa.
 
-
+Now we're almost ready to perform the learning experiment, they`re just a few manual tweaks necessary before we can start.
+The `quitpushed()`, `rhythmPushed()` and `songPushed()` functions are lacking arguments. This is because in step 4 we didn't specify any parameters for these functions. Since ActionEvent argument doesn't effect the workings of the function at all, we can just use null as a parameter for now. Next time, we can \\TODO to prevent this.
 
 
 ## step 7: Set up a regression test
