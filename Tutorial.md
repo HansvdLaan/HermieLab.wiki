@@ -5,7 +5,12 @@ In this tutorial, we will create a behavioral model of a simple music player. If
 ## step 1: Install HermieLab
 See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Started).
 
-## step 2: Checkout the Music Box Example
+## step 2: Download the Music Box Example
+//TODO: Add image of Music Box Example
+
+Download the [https://github.com/HansvdLaan/HermieLab-MusicBoxExample](Example).
+
+During this tutorial, we're going to learn a behavorial model of a simple music player. 
 
 ## step 3: Add maven dependencies
 
