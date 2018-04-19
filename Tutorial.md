@@ -48,7 +48,28 @@ public void reset(){
 
 Often applications don't have such a handy function and some parts have to be reset manually. For more information how to do this, please take a look at the adapter documentation //TODO Link.
 
-Lastly, we will indicate which methods the learner should use as inputs of the model and how we want to measure the effects of the method. Whenever a button is pressed in a JavaFX application, a pressed event is generated and it will be captured by the event handlers of these buttons. 
+Lastly, we will indicate which methods the learner should use as inputs of the model and how we want to measure the effects of the method. 
+
+Whenever a button is pressed in a JavaFX application, a pressed event is generated and it will be captured by the event handlers of these buttons. Therefore, we will use the methods which are called on button pushes as input. Annotate the event handler methods with the `@FunctionSymbol` annotation.
+
+```java
+    @FunctionSymbol(symbolID = "rhythmPushed", outputID = "state")
+    public void rhythmPushed(ActionEvent actionEvent) {
+        //code
+    }
+
+    @FunctionSymbol(symbolID = "songPushed", outputID = "state")
+    public void songPushed(ActionEvent actionEvent) {
+        //code
+    }
+
+    @FunctionSymbol(symbolID = "quitPushed", outputID = "state")
+    public void quitPushed(ActionEvent actionEvent) {
+        //code
+    }
+
+```
+
 
 
 ## step 5: Generate the setup
