@@ -179,7 +179,8 @@ A small explanation about the generated classes and components:
 * The checkers file contains information necessary for the checker. To see an example where the checker is needed, please try out //TODO.
 * The experiments file contains all information regarding the experiments. Namely, it contains the experimentID, which kind of automaton we're going to learn, which oracles are going to be used and the experiments input alphabet. 
 * The mappings file contains information on how to map abstract symbols to concrete symbols and visa versa.
-The generated XML-files aren't interesting to us at the moment, you do not have to look at them.
+
+The generated XML-files aren't interesting to us at the moment, you do not have to look at them. ///TODO, rephrase this.
 
 
 
