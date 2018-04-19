@@ -170,7 +170,20 @@ Swap out the first annotation processor with the other annotation processor:
 `hermielab.processor.BasicLearningSetupProcessor`. Rerun `mvn clean compile -X` and a package named 'hermielab' will appear in your target > generated-sources > annotations folder. This contains all the components necessary to create and run a learning experiment. 
 
 ## step 6: Create and run the experiment
-Create a new package called experiment and move the `ApplicationAdapter`, `ApplicationInjector` and the 3 generated xml files from the hermielab package to this new package. 
+Create a new package called experiment and move the `ApplicationAdapter`, `ApplicationInjector` and the 3 generated xml files from the hermielab package to this new package. This is to prevent the generated code being removed after you recompile the project.
+
+Lets us now create an experiment. In the experiment package, create a new class called `MyFirstExperiment`. Since our experiment is going to start a JavaFX application, also make it extend Application. (This is a JavaFX specific thing, if you're not learning a JavaFX application you do not need to bother with this step).
+
+You should now have something like this: 
+```java
+public class MyFirstExperiment extends Application{
+
+    @Override
+    public void start(Stage primaryStage) throws Exception {
+        //code
+    }
+}
+```
 
 ## step 7: Set up a regression test
 
