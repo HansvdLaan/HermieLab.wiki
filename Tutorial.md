@@ -27,7 +27,7 @@ To generate a learner setup which can learn this model, we need to provide it wi
 
 We will provide this information to the learning setup and it's different components through annotations. Let's start!
 
-First, we need to indicate what kind of model we want to learn and how the learner can start the program. We can do this with the Start Annotation. Annotate the start(Stage) method in Main with `@Start(automaton = "MealyMachine")`
+First, we need to indicate what kind of model we want to learn and how the Learner can start the program. We can do this with the Start Annotation. Annotate the `start(Stage)` method in `Main` with `@Start(automaton = "MealyMachine")`. Make sure to put the annotation above the `@Override` annotation. HermieLab annotations always need to be on top of other annotations.
 
 ```java
 @Start(automaton = "MealyMachine")
@@ -36,6 +36,19 @@ public void start(Stage primaryStage) throws Exception {
     // code
 }
 ```
+
+Now we will indicate how the Learner can reset this program. In this demo example we have included a `reset()` method for convenience. Annotate the `reset()` method with `PostQuery()`. This tells the Learner that this method should be executed after every Query.
+
+```java
+@PostQuery()
+public void reset(){
+    // code
+}
+```
+
+
+Often applications don't have such a handy function and some parts have to be reset manually. For more information how to do this, please take a look at the adapter documentation //TODO Link.
+
 
 ## step 5: Generate the setup
 
