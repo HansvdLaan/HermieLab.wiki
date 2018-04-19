@@ -4,7 +4,7 @@ Step 1: Clone the HermieLab repository
 
 Step 2: Run the `mvn clean install` command
 
-From this point on, we can use HermieLab in our projects. Just include these dependencies in your projects, reimport and then you're ready to go!
+From this point on, we can use HermieLab in our projects. Just include the dependencies shown below in your projects, reimport and then you're ready to go!
 
 ```xml
 <!-- For the annotations -->
