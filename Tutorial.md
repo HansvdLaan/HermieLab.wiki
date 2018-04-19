@@ -27,7 +27,7 @@ To generate a learner setup which can learn this model, we need to provide it wi
 
 We will provide this information to the learning setup and it's different components through annotations. Let's start!
 
-First, we need to indicate what kind of model we want to learn and how the learner can start the program. We can do this with the Start Annotation. Annotate the start(Stage) method in Main with @Start(automaton=
+First, we need to indicate what kind of model we want to learn and how the learner can start the program. We can do this with the Start Annotation. Annotate the start(Stage) method in Main with `@Start(automaton = "MealyMachine")`
 ## step 5: Generate the setup
 
 ## step 6: Run the experiment
