@@ -167,10 +167,10 @@ First, add the `hermielab.processor.AnnotationsProcessor` to your annotations pr
 Run the following maven command: `mvn clean compile -X`. A settings file will then be generated. This settings file contains all information necessary for the next annotation processor to generate all the components that make up the learning setup. 
 
 Swap out the first annotation processor with the other annotation processor:
-`hermielab.processor.BasicLearningSetupProcessor`. Rerun `mvn clean compile -X` and a package named 'hermielab' will appear in your target > generated-sources > annotations folder. This contains all the components necessary to create and run a learning experiment.
+`hermielab.processor.BasicLearningSetupProcessor`. Rerun `mvn clean compile -X` and a package named 'hermielab' will appear in your target > generated-sources > annotations folder. This contains all the components necessary to create and run a learning experiment. 
 
-## step 6: Run the experiment
-
+## step 6: Create and Run the experiment
+Create a new package called experiment and move the `ApplicationAdapter`, `ApplicationInjector` and the 3 generated xml files from the hermielab package to this new package. 
 
 ## step 7: Set up a regression test
 
