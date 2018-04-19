@@ -13,6 +13,7 @@ Download the [Music Box Example](https://github.com/HansvdLaan/HermieLab-MusicBo
 During this tutorial, we're going to learn a behavorial model of a simple music player. It has 3 Buttons, a Song button which when pressed starts a song, a Rhythm button which when pressed starts a rhythm and a Quit button which stops what is currently playing. A rhythm and a song can be played at the same time.
 
 ## step 3: Add maven dependencies
+See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Started).
 
 ## step 4: Annotate all the things!
 
