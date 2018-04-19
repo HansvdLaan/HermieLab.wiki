@@ -53,21 +53,20 @@ Lastly, we will indicate which methods the learner should use as inputs of the m
 Whenever a button is pressed in a JavaFX application, a pressed event is generated and it will be captured by the event handlers of these buttons. Therefore, we will use the methods which are called on button pushes as input. Annotate the event handler methods with the `@FunctionSymbol` annotation.
 
 ```java
-    @FunctionSymbol(symbolID = "rhythmPushed", outputID = "state")
-    public void rhythmPushed(ActionEvent actionEvent) {
-        //code
-    }
+@FunctionSymbol(symbolID = "rhythmPushed", outputID = "state")
+public void rhythmPushed(ActionEvent actionEvent) {
+    //code
+}
 
-    @FunctionSymbol(symbolID = "songPushed", outputID = "state")
-    public void songPushed(ActionEvent actionEvent) {
-        //code
-    }
+@FunctionSymbol(symbolID = "songPushed", outputID = "state")
+public void songPushed(ActionEvent actionEvent) {
+    //code
+}
 
-    @FunctionSymbol(symbolID = "quitPushed", outputID = "state")
-    public void quitPushed(ActionEvent actionEvent) {
-        //code
-    }
-
+@FunctionSymbol(symbolID = "quitPushed", outputID = "state")
+public void quitPushed(ActionEvent actionEvent) {
+    //code
+}
 ```
 
 
