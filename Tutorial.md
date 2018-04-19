@@ -60,4 +60,4 @@ Often applications don't have such a handy function and some parts have to be re
 ## step 8: Prove your player works correctly
 TBA
 
-## extra: Learn how to play a song
+## extra: Learn how to play a song (DFA)
