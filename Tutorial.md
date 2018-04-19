@@ -164,6 +164,9 @@ First, add the `hermielab.processor.AnnotationsProcessor` to your annotations pr
 ```
 </details>
 
+Run the following maven command: `mvn clean compile -X`. A settings file will then be generated. This settings file contains all information necessary for the next annotation processor to generate all the components that make up the learning setup. 
+
+
 ## step 6: Run the experiment
 
 ## step 7: Set up a regression test
