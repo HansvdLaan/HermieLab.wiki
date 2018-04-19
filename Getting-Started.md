@@ -6,8 +6,9 @@ Step 2: Run the `mvn clean install` command
 
 From this point on, we can use HermieLab in our projects. Just include these dependencies in your projects and then you're ready to go:
 
-**For the annotations:**
+
 ```
+**For the annotations:**
 <dependency>
     <groupId>hansvdlaan.hermielab</groupId>
     <artifactId>annotations</artifactId>
