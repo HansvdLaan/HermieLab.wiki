@@ -29,12 +29,13 @@ We will provide this information to the learning setup and it's different compon
 
 First, we need to indicate what kind of model we want to learn and how the learner can start the program. We can do this with the Start Annotation. Annotate the start(Stage) method in Main with `@Start(automaton = "MealyMachine")`
 
-` @Start(automaton = "MealyMachine")
+```java
+ @Start(automaton = "MealyMachine")
     @Override
     public void start(Stage primaryStage) throws Exception{ 
     [...] 
 }
- `
+```
 
 ## step 5: Generate the setup
 
