@@ -10,7 +10,7 @@ See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Start
 
 Download the [Music Box Example](https://github.com/HansvdLaan/HermieLab-MusicBoxExample).
 
-During this tutorial, we're going to learn a behavorial model of a simple music player. It has 3 Buttons, a Song button which when pressed starts a song, a Rhythm button which when pressed starts a rhythm and a Quit button which stops what is currently playing. A rhythm and a song can be played at the same time.
+During this tutorial, we're going to learn a behavorial model of a simple MVC-style music player. It has 3 Buttons, a Song button which when pressed starts a song, a Rhythm button which when pressed starts a rhythm and a Quit button which stops what is currently playing. A rhythm and a song can be played at the same time.
 
 ## step 3: Add maven dependencies
 See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Started).
@@ -50,7 +50,7 @@ Often applications don't have such a handy function and some parts have to be re
 
 Lastly, we will indicate which methods the learner should use as inputs of the model and how we want to measure the effects of the method. 
 
-Whenever a button is pressed in a JavaFX application, a pressed event is generated and it will be captured by the event handlers of these buttons. Therefore, we will use the methods which are called on button pushes as input. Annotate the event handler methods with the `@FunctionSymbol` annotation.
+Whenever a button is pressed in a JavaFX application, a pressed event is generated and it will be captured by the event handlers of these buttons. Therefore, we will use the methods which are called on button pushes as input. Annotate the event handler methods in `Controller` with the `@FunctionSymbol` annotation.
 
 ```java
 @FunctionSymbol(symbolID = "rhythmPushed", outputID = "state")
@@ -69,7 +69,7 @@ public void quitPushed(ActionEvent actionEvent) {
 }
 ```
 
-
+Note how we have set the outputID to "state". This is because we don't want to observe the output of this function (which isn't possible anyway) but instead observe the state of the Music Box. Annotate the 
 
 ## step 5: Generate the setup
 
