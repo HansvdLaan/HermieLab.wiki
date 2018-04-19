@@ -185,6 +185,7 @@ The `quitpushed()`, `rhythmPushed()` and `songPushed()` functions are lacking ar
 
 
 ## step 7: Set up a regression test
+TBA
 
 ## step 8: Prove your player works correctly
 TBA
