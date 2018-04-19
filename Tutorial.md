@@ -88,8 +88,7 @@ To generate the setup, we have to perform 2 steps. First, we have to generate a 
 First, add the `hermielab.processor.AnnotationsProcessor` to your annotations processors. 
 <details>
 <summary>Your POM then should look like this:</summary>
-```
-
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
