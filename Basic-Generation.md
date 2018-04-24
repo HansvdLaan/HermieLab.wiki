@@ -1,6 +1,6 @@
 The generation of learning experiments consists of 3 steps. 
 
-First, you annotate the SUL, run the `hermielab.processor.AnnotationsProcessor` annotation processor which generate a file (Hermielabsettings.xml) containing an abstract model of your program and all information necessary to generate an experiment. More informations about the different annotations can be found in the Javadoc or in their respective wiki pages below.
+First, you annotate the SUL, run the `hermielab.processor.AnnotationsProcessor` annotation processor which generate a file (Hermielabsettings.xml) containing an abstract model of your program and all information necessary to generate an experiment.
 
 Secondly, you run the `hermielab.processor.BasicLearningSetupProcessor` annotation processor which generates the learning setup itself.
 
