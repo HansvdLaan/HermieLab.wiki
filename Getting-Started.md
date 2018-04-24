@@ -48,7 +48,7 @@ the learning setups -->
 ```
 
 ## LearnLib
-```
+```xml
     <dependencyManagement>
         <dependencies>
             <!--
