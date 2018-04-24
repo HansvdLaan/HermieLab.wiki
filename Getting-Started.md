@@ -30,12 +30,14 @@ the learning setups -->
     <version>0.1-SNAPSHOT</version>
 </dependency>
 
+<!-- For the bytecode injections-->
 <dependency>
     <groupId>org.javassist</groupId>
     <artifactId>javassist</artifactId>
     <version>3.20.0-GA</version>
 </dependency>
 
+<!-- For the NFA checking-->
 <dependency>
     <groupId>Jflap</groupId>
     <artifactId>Jflap</artifactId>
