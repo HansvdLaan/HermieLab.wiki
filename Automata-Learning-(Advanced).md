@@ -25,13 +25,14 @@ There are six main challenges which one faces when using active automata learnin
  
 ### Interacting with real systems:
 Queries consisting of abstract input symbols have to be translated to queries consisting of concrete input symbols. Furthermore, an interface to apply these queries on the SUL and observe their results has to be established. 
-### Input applicability:
+### Input applicability: 
+Not all concrete input symbols can be executed by the SUL at any given moment. For example, a concrete input symbol representing a button press could not be executed if that button is not visible on screen.
 ### Quantity of required membership queries:
-Small learning experiments generally require only a few hundred membership queries, however learning real-world systems often requires several orders of magnitude more [10]. EX: Case learning A piece of Embedded Control Software of printers and copiers cost around 30.000.000 membership queries. Additionally, the speed of which the experimental simulation test environments can process membership queries is much faster than that of realistic test environments, in which a query could cost as much as a second or a minute to be fully answered. 
+Small learning experiments generally require only a few hundred membership queries, however learning real-world systems often requires several orders of magnitude more [10]. For example, in [this study](http://www.mbsd.cs.ru.nl/publications/papers/fvaan/ESM/main.pdf) where they learned the embedded control software of océ printers and copiers they needed around 30.000.000 membership queries to learn the complete model. Additionally, the speed of which the experimental simulation test environments can process membership queries is much faster than that of realistic test environments, in which a query could cost as much as a second or a minute to be fully answered. 
 ### Independence of queries:
 Queries have to be independent. To achieve independence SULs might require to be reset, which can be a very time expensive task, especially for server-based systems or systems interacting with databases.
 ### Parameter and value domains:
-The abstract input and abstract output alphabets need to be a suitable abstraction of concrete system alphabet. However, since concrete system alphabet -> all possible actions with all possible parameters and all possible. As a consequence, infinite alphabets.
+The abstract input and abstract output alphabets need to be a suitable abstraction of concrete system alphabet. However, since the concrete system alphabet contains all possible actions with all possible parameters we sometimes have almost infinite alphabets.
 ### Realizing equivalence queries:
 Realizing equivalence queries through testing is typically unrealistic, in particular when learning a black-box system. In practice, equivalence queries will have to be approximated using membership queries. 
 
