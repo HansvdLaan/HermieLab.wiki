@@ -14,9 +14,9 @@ These are the annotations which can be used to set details about the learning se
 
 ### @PostInputInvocation
 
-### PreOutputInvocation
+### @PreOutputInvocation
 
-### PostOutputInvocation
+### @PostOutputInvocation
 
 
 
