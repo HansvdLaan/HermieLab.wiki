@@ -6,7 +6,7 @@ Step 2: Run the `mvn clean install` command
 
 From this point on, we can use HermieLab in our projects. Just include the dependencies shown below in your projects, reimport and then you're ready to go!
 
-##HermieLab
+## HermieLab
 ```xml
 <!-- For the annotations -->
 <dependency>
@@ -29,9 +29,23 @@ the learning setups -->
     <artifactId>core</artifactId>
     <version>0.1-SNAPSHOT</version>
 </dependency>
+
+<dependency>
+    <groupId>org.javassist</groupId>
+    <artifactId>javassist</artifactId>
+    <version>3.20.0-GA</version>
+</dependency>
+
+<dependency>
+    <groupId>Jflap</groupId>
+    <artifactId>Jflap</artifactId>
+    <version>1.7.0</version>
+    <scope>system</scope>
+    <systemPath>${project.basedir}/resources/jflaplib-cli-1.3-bundle.jar</systemPath>
+</dependency>
 ```
 
-##LearnLib
+## LearnLib
 ```
     <dependencyManagement>
         <dependencies>
