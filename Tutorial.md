@@ -10,7 +10,7 @@ See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Start
 
 Download the [Music Box Example](https://github.com/HansvdLaan/HermieLab-MusicBoxExample).
 
-During this tutorial, we're going to learn a behavorial model of a simple MVC-style music player. It has 3 Buttons, a Song button which when pressed starts a song, a Rhythm button which when pressed starts a rhythm and a Quit button which stops what is currently playing. A rhythm and a song can be played at the same time.
+During this tutorial, we're going to learn a behavioral model of a simple MVC-style music player. It has 3 Buttons, a Song button which when pressed starts a song, a Rhythm button which when pressed starts a rhythm and a Quit button which stops what is currently playing. A rhythm and a song can be played at the same time.
 
 ## step 3: Add maven dependencies
 See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Started).
@@ -167,7 +167,7 @@ First, add the `hermielab.processor.AnnotationsProcessor` to your annotations pr
 Run the following maven command: `mvn clean compile -X`. A settings file will then be generated. This settings file contains all information necessary for the next annotation processor to generate all the components that make up the learning setup. 
 
 Swap out the first annotation processor with the other annotation processor:
-`hermielab.processor.BasicLearningSetupProcessor`. Rerun `mvn clean compile -X`. A package named 'hermielab' will appear in your target > generated-sources > annotations folder. This contains all the components necessary to create and run a learning experiment togheter with a small demo experiment.
+`hermielab.processor.BasicLearningSetupProcessor`. Rerun `mvn clean compile -X`. Afterwards, a package named 'hermielab' will appear in your target > generated-sources > annotations folder. This contains all the components necessary to create and run a learning experiment together with a small demo experiment.
 
 ## step 6: Create and run the experiment
 Create a new package called experiment and move the `Experiment`, `ApplicationAdapter`, `ApplicationInjector` and the 3 generated xml files from the hermielab package to this new package. This is to prevent the generated code being removed after you recompile the project.
@@ -180,7 +180,7 @@ A small explanation about the generated classes and components:
 * The experiments file contains all information regarding the experiments. Namely, it contains the experiment ID, which kind of automaton we're going to learn, which oracles are going to be used and the experiments input alphabet. 
 * The mappings file contains information on how to map abstract symbols to concrete symbols and vice versa.
 
-Now we're almost ready to perform the learning experiment, they're just a few manual tweaks necessary before we can start. Often the learning experiment require a few manual additions before an experiment can be started.The `quitpushed()`, `rhythmPushed()` and `songPushed()` functions are lacking arguments. This is because in step 4 we didn't specify any parameters for these functions. Since ActionEvent argument doesn't effect the workings of the function at all, we can just use null as a parameter for now. 
+Now we're almost ready to perform the learning experiment, they're just a few manual tweaks necessary before we can start. Often the learning experiment requires a few manual additions before an experiment can be started.The `quitpushed()`, `rhythmPushed()` and `songPushed()` functions are lacking arguments. This is because in step 4 we didn't specify any parameters for these functions. Since ActionEvent argument doesn't affect the workings of the function at all, we can just use null as a parameter for now. 
 
 Furthermore, Before we can actually invoke `start()` on `Main` at least one instance of the `Main` class has to be instantiated so we can retrieve it with the `instance.getClassInstance()` method. Add `new Main()` before `this.start0()` in the `start()` method of the `Adapter`. Lastly, add a `new Stage()` parameter to the start method and catch the exceptions it might throw.
 
