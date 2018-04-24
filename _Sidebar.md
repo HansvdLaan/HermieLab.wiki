@@ -9,8 +9,6 @@
 
 [[Automata Learning (Advanced)]]
 
-[[Features]]
-
 [[Examples]]
 
 # Setup Generation
