@@ -21,7 +21,7 @@ Automata learning has been applied create behavioral models for a plentitude of 
 * Embedded Control Software [X] 
 
 # Challenges in practical applications
-There are six main challenges which one faces when using active automata learning to learn real-world systems (partly inspired by [10] [21]).
+There are six main challenges which one faces when using active automata learning to learn real-world systems ([10] [21]).
  
 ### Interacting with real systems:
 Queries consisting of abstract input symbols have to be translated to queries consisting of concrete input symbols. Furthermore, an interface to apply these queries on the SUL and observe their results has to be established. 
