@@ -2,7 +2,7 @@ These are the annotations which can be used to set details about the learning se
 
 All annotations except Start have an `order()` method to set in which order the annotated methods should be executed. If this value is left empty, it will be executed last. Below all annotations are showcased together with a small example.
 
-### @Start
+### @Start(automaton)
 The Start annotation is used to indicate which method should be called to start the SUL and which kind of automaton should be learned.
 
 ```java
@@ -13,7 +13,7 @@ public static void main(String[] args) throws Exception {
 }
 ```
 
-### @Initialize
+### @Initialize(order)
 The Initialize annotation is used to indicate which method should be called to initialize the SUL. This method will be called after the method annotated with Start. In the example below, the order in which the methods will be called is a(), c(), b().
 
 ```java
@@ -33,25 +33,25 @@ public void c() {
 }
 ```
 
-### @Shutdown
+### @Shutdown(order)
 The Shutdown annotation is used to indicate which method should be called to shut down the SUL.
 
-### @PreQuery
+### @PreQuery(order)
 The PreQuery annotation type is used to indicate which method should be called before each Query on the SUL as to ensure query equivalence.
 
-### @PostQuery
+### @PostQuery(order)
 The PostQuery is used to indicate which method should be called after each Query on the SUL as to ensure query equivalence.
 
-### @PreInputInvocation
+### @PreInputInvocation(order)
 The PreInputInvocation annotation type is used to indicate which method should be called before any input method of any input symbol is invocated on the SUL as to ensure query equivalence.
 
-### @PostInputInvocation
+### @PostInputInvocation(order)
 The PostInputInvocation annotation type is used to indicate which method should be called after any input method of any input symbol is invocated on the SUL as to ensure query equivalence.
 
-### @PreOutputInvocation
+### @PreOutputInvocation(order)
 The PreOutputInvocationannotation type is used to indicate which method should be called before any output method of any input symbol is invocated on the SUL as to ensure query equivalence.
 
-### @PostOutputInvocation
+### @PostOutputInvocation(order)
 The PostOutputInvocationannotation type is used to indicate which method should be called after any output method of any input symbol is invocated on the SUL as to ensure query equivalence.
 
 
