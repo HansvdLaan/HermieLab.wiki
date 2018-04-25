@@ -6,7 +6,37 @@ We have 2 kinds of predicates, "regular" predicates and NFA-based predicates. Bo
 
 ## Regular predicates
 ```java
-    @Predicate(ID = "PredicateA")
+@Predicate(ID = "PredicateA")
+public boolean predA(){
+    //some code
+};
+
+@Predicate(ID = "PredicateB")
+public boolean predB(){
+    //some code
+};
+
+@FunctionSymbol(symbolID = "FooFunction", predicates = {"PredicateA"})
+public void foo() {
+    // some code
+}
+
+@FieldMethodSymbol(fieldID = "BarField", outputIDs = {"output"}, 
+    fieldMethods = {"BarMethod()"}, predicates = {"PredicateB"})
+public Bar bar;
+
+
+@WidgetSymbol(widgetID = "BazButton", outputIDs = {"output"}, 
+    events = {"press", "release"},
+    predicates = {"PredicateA","PredicateB"})
+public Button baz;
+```
+
+The above predicates enforce that the behavior tied to the input symbols (i.e. the annotated methods) can only be executed when the given predicates are true. This means that the behavior tied to "FooFunction" can only be executed by the SUL when the function tied to predicate "PredicateA" returns true, that the behavior tied to "Barfield.BarMethod" can only be executed by the SUL when the function tied to predicate "PredicateB" returns true and that the behavior tied to event handling of the press and release events by the BazButton can only be invoked on the SUL when PredicateA and predicateB are both true.
+
+## NFA predicates
+```java
+@Predicate(ID = "PredicateA")
     public boolean predA(){
         //some code
     };
@@ -31,5 +61,3 @@ We have 2 kinds of predicates, "regular" predicates and NFA-based predicates. Bo
             predicates = {"PredicateA","PredicateB"})
     public Button baz;
 ```
-
-The above predicates enforce that the behavior tied to the input symbols (i.e. the annotated methods) can only be executed when the given predicates are true. This means that the behavior tied to "FooFunction" can only be executed by the SUL when the function tied to predicate "PredicateA" returns true, that the behavior tied to "Barfield.BarMethod" can only be executed by the SUL when the function tied to predicate "PredicateB" returns true and that the behavior tied to event handling of the press and release events by the BazButton can only be invoked on the SUL when PredicateA and predicateB are both true.
