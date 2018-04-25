@@ -4,7 +4,31 @@ To deal with this challenge, it's possible to constrain when input symbols can b
 
 We have 2 kinds of predicates, "regular" predicates and NFA-based predicates. Both can be used with all types of Symbols:
 ```java
+    @Predicate(ID = "PredicateA")
+    public boolean predA(){
+        //some code
+    };
 
+    @Predicate(ID = "PredicateB")
+    public boolean predB(){
+        //some code
+    };
+
+    @FunctionSymbol(symbolID = "FooFunction", predicates = {"PredicateA"},
+    nfapredicates = {"nfa1#DummyNFA[Transition1]#TEST"})
+    public void foo() {
+        // some code
+    }
+
+    @FieldMethodSymbol(fieldID = "BarField", outputIDs = {"output"}, fieldMethods = {"BarMethod()"},
+            predicates = {"PredicateB"}, nfapredicates = {"nfa1#DummyNFA[Transition2]#TEST"})
+    public Bar bar;
+
+
+    @WidgetSymbol(widgetID = "BazButton", outputIDs = {"output"}, events = {"press", "release"},
+            predicates = {"PredicateA","PredicateB"},
+            nfapredicates = {"nfa1#DummyNFA[Transition3]#TEST"})
+    public Button baz;
 ```
 
 
