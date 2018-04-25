@@ -124,7 +124,7 @@ public void songPushed() {
 
 Furthermore, Before we can actually invoke `start()` on `Main` at least one instance of the `Main` class has to be instantiated so we can retrieve it with the `instance.getClassInstance()` method. Add `new Main()` before `this.start0()` in the `start()` method of the `Adapter`. Lastly, add a `new Stage()` parameter to the start method and catch the exceptions it might throw.
 
-```
+```java
 @Override
 public void start() {
     this.start0();
@@ -138,7 +138,9 @@ public void start0() {
         e.printStackTrace();
     }
 }
+```
 
+Congratulations, you now have a working learning setup! Run the experiment (`Experiment.start()`) and observe the learned model. You can copy and paste the learned model into [GraphViz](http://www.webgraphviz.com/) to visualize it.
 ## step 5: Set up a regression test
 TBA
 
