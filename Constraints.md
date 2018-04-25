@@ -59,11 +59,11 @@ NFA predicates are quity tricky. They are constructed in the form ` costum_nfa_I
 * `transition_label` is the label which should be replaced with the ID of the symbol,
 * `Group` is the group to which this NFA belongs. 
 
-They NFA's used to check input applicability will be generated during runtime. Template NFA's can be created with JFLAP([GUI](http://www.jflap.org/jflaptmp/)/[CLI](https://github.com/citiususc/jflap-lib)) should be in the same folder as the checkers.xml file. Multiple symbols can make use of the same transitions. If a transition label isn't replaced with the ID of a symbol, it will be replaced with a λ-step.
-
 ![NFA_Example](https://imgur.com/L0Rfd3c.png)
 
+They NFA's used to check input applicability will be generated during runtime. Template NFA's can be created with JFLAP([GUI](http://www.jflap.org/jflaptmp/)/[CLI](https://github.com/citiususc/jflap-lib)) should be in the same folder as the checkers.xml file. Multiple symbols can make use of the same transitions. If a transition label isn't replaced with the ID of a symbol, it will be replaced with a λ-step. An input symbol's behavior can only be executed by the SUL if and only if the groups of NFA's accept the word containing all input symbols leading up and including the latest input symbol. 
 
+During runtime, the myNFA and myNFA2 NFAs will be generated. 
 
 
 The above NFA-based predicates enforce that behavior of the given symbols may only be executed if the NFA's accept the give words.
