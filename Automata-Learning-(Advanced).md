@@ -3,13 +3,13 @@
 
 ![Learning Setup](https://imgur.com/LgzHdqD.png)
 
-Now going a bit more in-depth, HermieLab also makes use of an 
-
-Furthermore, the learning is done by the Learner asking 2 different types of queries to the Teacher: membership and equivalence queries. With the answers to these queries, the Learner can extract behavioral information about the SUL and refine its hypothesis automaton (the automaton which the learner believes models the SUL’s behavior).
+Going a bit more in-depth, the learning is done by the Learner asking 2 different types of queries to the Teacher: membership and equivalence queries. With the answers to these queries, the Learner can extract behavioral information about the SUL and refine its hypothesis automaton (the automaton which the learner believes models the SUL’s behavior).
 
 A membership query tests whether a sequence of input symbols is accepted by the SUL and what output is generated.
 
 An equivalence query checks whether the hypothesis automaton constructed up till now correctly represents the behavior of the SUL. If it does, the learning procedure is successfully completed and the generated model correctly describes the SUL’s behavior. If it doesn't, a counterexample will be returned and the learning process continues. 
+
+Furthermore, we often use 2 different kind of alphabets; an abstract and a concrete alphabet. In HermieLab, abstract input symbols are the (generated) ID of symbols, concrete input symbols are pairs of method invocations (one method to cause behavior and one method to observe the results of this behavoir), the concrete output alphabet is a collection of Optional<Object> and the abstract output alphabet is made out of strings of booleans.
 
 # Examples of automata learning in practice
 Automata learning has been applied create behavioral models for a plentitude of systems. Below a few examples can be found, more can be seen in [X].
