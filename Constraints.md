@@ -63,7 +63,7 @@ They are constructed in the form `costum_nfa_ID#nfa_file_name[transition_label]#
 
 ![NFA_Example](https://imgur.com/L0Rfd3c.png)
 
-They NFA's used to check input applicability will be generated during runtime. Template NFA's can be created with JFLAP([GUI](http://www.jflap.org/jflaptmp/)/[CLI](https://github.com/citiususc/jflap-lib)) should be in the same folder as the checkers.xml file. Multiple symbols can make use of the same transitions. If a transition label isn't replaced with the ID of a symbol, it will be replaced with a λ-step.  
+They NFA's used to check input applicability will be generated during runtime. Template NFA's can be created with JFLAP ([GUI](http://www.jflap.org/jflaptmp/)/[CLI](https://github.com/citiususc/jflap-lib)) should be in the same folder as the checkers.xml file. Multiple symbols can make use of the same transitions. If a transition label isn't replaced with the ID of a symbol, it will be replaced with a λ-step.  
 
 In the above example, the SUL after it's initialized or reset can execute the behavior tied to FooFunction once, twice but not thrice. From that point on we can only execute the behavior tied to the handling of a BazButton_press or a BazButton_release. Additionally, because of the constraints imposed by myNFA2 we can only execute BarField_barMethod() twice. 
 
