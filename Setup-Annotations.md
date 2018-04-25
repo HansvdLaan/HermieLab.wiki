@@ -1,8 +1,8 @@
 These are the annotations which can be used to set details about the learning setup, such as which methods should be called to start, initialize and shut down the SUL and which methods should be called to ensure equivalence between queries. 
 
-All annotations except Start have an `order()` method to set in which order the annotated methods should be executed. If this value is left empty, it will be executed last. Below all annotations are showcased together with a small example.
+All annotations except Start have an `order()` method to set in which order the annotated methods should be executed. If this value is left empty, it will be executed last. Below all annotations are showcased together with a few small examples.
 
-### @Start(automaton)
+### @Start()
 The Start annotation is used to indicate which method should be called to start the SUL and which kind of automaton should be learned.
 
 ```java
