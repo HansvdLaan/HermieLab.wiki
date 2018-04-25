@@ -52,7 +52,7 @@ public Bar bar;
     nfapredicates = {"myNFA#NFAFile[T2]#TestGroup"})
 public Button baz;
 ```
-
-
+NFA predicates are quity tricky. They are constructed in the form costum_nfa_ID#nfa_file_name[transition_label]#nfa_group.
+Where costum_nfa_ID is the ID of the NFA generated from a template NFA, which should be placed in the same folder as your checker.xml file under the name nfa_file_name.jff. In this NFA, the transition labels 'transition_label' is replaced with the ID of the symbol. At the moment, only one NFA is allowed per group. In future releases, multiple NFA's will be allowed in the same group and you can specify costum rules as to how to combine them (This is something which is hardcoded at the moment for the GUI group which enforces JavaFX's GUI constraints where NFA's care combined in a particular way).
 
 The above NFA-based predicates enforce that behavior of the given symbols may only be executed if the NFA's accept the give words.
