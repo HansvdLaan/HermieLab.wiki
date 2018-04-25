@@ -36,15 +36,6 @@ the learning setups -->
     <artifactId>javassist</artifactId>
     <version>3.20.0-GA</version>
 </dependency>
-
-<!-- For the NFA checking-->
-<dependency>
-    <groupId>Jflap</groupId>
-    <artifactId>Jflap</artifactId>
-    <version>1.7.0</version>
-    <scope>system</scope>
-    <systemPath>${project.basedir}/resources/jflaplib-cli-1.3-bundle.jar</systemPath>
-</dependency>
 ```
 
 ## LearnLib
@@ -138,4 +129,32 @@ the learning setups -->
             <artifactId>automata-commons-dotutil</artifactId>
         </dependency>
     </dependencies>
+```
+
+##Jflap
+JFLAP relies on jitpack.io instead of maven central to deliver artifacts. Just add the following snippet to your pom.xml file to use the jitpack repository:
+```xml
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
+```
+Finally, include jflap-lib as a dependency:
+```xml
+<dependency>
+    <groupId>com.github.citiususc</groupId>
+    <artifactId>jflap-lib</artifactId>
+    <version>1.3</version>
+</dependency>
+```
+
+JFlap has a small assertion bug which is hindering when you want to debug JFLAP. In the resource folder within this project, a fixed version can be found. To use this version instead, just include this as dependency:
+```xml
+<dependency>
+    <groupId>Jflap</groupId>
+    <artifactId>Jflap</artifactId>
+    <version>1.7.0</version>
+    <scope>system</scope>
+    <systemPath>${project.basedir}/src/main/resources/jflaplib-cli-1.3-bundle.jar</systemPath>
+</dependency>
 ```
