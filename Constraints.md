@@ -65,5 +65,5 @@ The template NFA's can be created with JFLAP([GUI](http://www.jflap.org/jflaptmp
 
 The above NFA-based predicates enforce that behavior of the given symbols may only be executed if the NFA's accept the give words.
 
-In the future, groups will provide a method for combining and synchronizing NFAs. In future releases, multiple NFA's will be allowed in the same group and you can specify custom rules as to how to synchronize and combine them (This is something which is hardcoded at the moment for the GUI group which enforces JavaFX's GUI constraints where NFA's care combined in a particular way). At the moment, only one NFA is allowed per group and it is not possible to define synchronization / combination rules.
+In the future, groups will provide a method for combining and synchronizing NFAs. In future releases, multiple NFA's will be allowed in the same group and you can specify custom rules as to how to synchronize and combine them (This is something which is hardcoded at the moment for the GUI group which enforces JavaFX's GUI constraints where NFA's care combined in a particular way). At the moment, only one NFA is allowed per group and it is not yet possible to define synchronization/combination rules.
 
