@@ -59,9 +59,9 @@ NFA predicates are quity tricky. They are constructed in the form ` costum_nfa_I
 * `transition_label` is the label which should be replaced with the ID of the symbol,
 * `Group` is the group to which this NFA belongs. 
 
-Please note that the files of the template NFA's should be in the same folder as the checker.xml file.
+The template NFA's can be created with JFLAP([GUI editor](http://www.jflap.org/jflaptmp/)/[https://github.com/citiususc/jflap-lib](CLI & library)) should be in the same folder as the checker.xml file.
 
-![NFA_Example](https://imgur.com/z7prTmt.png)
+![NFA_Example](https://imgur.com/L0Rfd3c.png)
 
 The above NFA-based predicates enforce that behavior of the given symbols may only be executed if the NFA's accept the give words.
 
