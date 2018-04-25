@@ -33,7 +33,7 @@ public void start(Stage primaryStage) throws Exception {
 }
 ```
 
-Now we will indicate how the Learner can reset this program. In this demo example we have included a `reset()` method for convenience. Annotate the `reset()` method in `Main` with `@PostQuery()`. This tells the Learner that this method should be executed after every query.
+Now we will indicate how the Learner can reset this program. In this demo example we have included a `reset()` method for convenience. Annotate the `reset()` method in `Controller` with `@PostQuery()`. This tells the Learner that this method should be executed after every query.
 
 ```java
 @PostQuery()
