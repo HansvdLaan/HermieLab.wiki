@@ -2,7 +2,9 @@ As introduced in the challenges of automata learning in practice, not all concre
 
 To deal with this challenge, it's possible to constrain when input symbols can be asked to the SUL with the help of predicates. If a predicate is true, the input symbol can be passed to the SUL. If a predicate is false, the input symbol cannot be passed to the SUL. In this case, an error is returned. 
 
-We have 2 kinds of predicates, "regular" predicates and NFA-based predicates. Both can be used with all types of Symbols:
+We have 2 kinds of predicates, "regular" predicates and NFA-based predicates. Both can be used with all types of Symbols
+
+## Regular predicates
 ```java
     @Predicate(ID = "PredicateA")
     public boolean predA(){
@@ -14,23 +16,21 @@ We have 2 kinds of predicates, "regular" predicates and NFA-based predicates. Bo
         //some code
     };
 
-    @FunctionSymbol(symbolID = "FooFunction", predicates = {"PredicateA"},
-            nfapredicates = {"nfa1#DummyNFA[Transition1]#TEST"})
+    @FunctionSymbol(symbolID = "FooFunction", predicates = {"PredicateA"})
     public void foo() {
         // some code
     }
 
     @FieldMethodSymbol(fieldID = "BarField", outputIDs = {"output"}, 
-            fieldMethods = {"BarMethod()"}, predicates = {"PredicateB"}, 
-            nfapredicates = {"nfa1#DummyNFA[Transition2]#TEST"})
+            fieldMethods = {"BarMethod()"}, predicates = {"PredicateB"})
     public Bar bar;
 
 
     @WidgetSymbol(widgetID = "BazButton", outputIDs = {"output"}, 
             events = {"press", "release"},
-            predicates = {"PredicateA","PredicateB"}, 
-            nfapredicates = {"nfa1#DummyNFA[Transition3]#TEST"})
+            predicates = {"PredicateA","PredicateB"})
     public Button baz;
 ```
 
-
+WIP:
+The above predicates enforce that the behavior tied to the input symbols (i.e. the annotated methods) can only be executed when the given predicates are true. This means that the behavior tied to "FooFunction" can only be executed by the SUL when the function tied to predicate "PredicateA" returns true, that the behavior tied to "Barfield.BarMethod" can only be executed by the SUL when the function tied to predicate "PredicateA" returns true and that the behavior tied to the invocation can only be executed by the SUL when the function tied to predicate "PredicateA" returns true
