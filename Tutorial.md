@@ -81,13 +81,19 @@ Congratulations, we have now provided all information our learning setup needs t
 ## step 3: Generate the setup
 To generate the setup, we have to perform 2 steps. First, we have to generate a settings file containing all the information necessary to generate the setup. Secondly we have to generate the components from this settings file. This can be done using annotation Processors. 
 
-First, add the `hermielab.processor.AnnotationsProcessor` to your annotations processors under build > plugins > plugin > annotationProcessors in the POM. 
+First, add the `hermielab.processor.AnnotationsProcessor` to your annotations processors under build > plugins > plugin > configuration > annotationProcessors in the POM in your compile plugin.
 ```xml
 <plugin>
     [...]
-    <annotationProcessors>
-        <annotationProcessor>hermielab.processor.AnnotationsProcessor</annotationProcessor>
-    </annotationProcessors>
+    <configuration>
+        <source>1.8</source>
+        <target>1.8</target>
+        <encoding>UTF-8</encoding>
+        <showWarnings>true</showWarnings>
+        <annotationProcessors>
+            <annotationProcessor>hermielab.processor.AnnotationsProcessor</annotationProcessor>
+        </annotationProcessors>
+    </configuration>
     [...]         
 </plugin>
 ```
@@ -95,7 +101,7 @@ First, add the `hermielab.processor.AnnotationsProcessor` to your annotations pr
 Run the following maven command: `mvn clean compile -X`. A settings file called hermielabsettings.xml will be generated. This settings file contains all information necessary for the next annotation processor to generate all the components that make up the learning setup. 
 
 Swap out the first annotation processor with the other annotation processor:
-`hermielab.processor.BasicLearningSetupProcessor`. Rerun `mvn clean compile -X`. Afterwards, a package named 'hermielab' will appear in your target > generated-sources > annotations folder. This contains all the components necessary to create and run a learning experiment together with a small demo experiment.
+`hermielab.processor.BasicLearningSetupProcessor`. Rerun `mvn clean compile -X`. Afterward, a package named 'hermielab' will appear in your target > generated-sources > annotations folder. This contains all the components necessary to create and run a learning experiment together with a small demo experiment.
 
 ## step 4: Create and run the experiment
 Create a new package called experiment and move the `Experiment`, `ApplicationAdapter`, `ApplicationInjector` and the 3 generated xml files from the hermielab package to this new package. This is to prevent the generated code being removed after you recompile the project.
