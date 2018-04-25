@@ -54,13 +54,16 @@ public Button baz;
 ```
 NFA predicates are quity tricky. They are constructed in the form ` costum_nfa_ID#nfa_file_name[transition_label]#nfa_group` Where:
 
-`costum_nfa_ID` is the ID of the NFA generated from a template NFA,
-`nfa_file_name` is the filename of the template NFA, which should which should be placed in the same folder as your checker.xml file under the name nfa_file_name.jff,
-`transition_label` is the label which should be replaced with the ID of the symbol,
-`Group` is the group to which this NFA belongs. 
+* `costum_nfa_ID` is the ID of the NFA generated from a template NFA,
+* `nfa_file_name` is the filename of the template NFA,
+* `transition_label` is the label which should be replaced with the ID of the symbol,
+* `Group` is the group to which this NFA belongs. 
+
+Please note that the files of the template NFA's should be in the same folder as the checker.xml file.
 
 ![NFA_Example](https://imgur.com/z7prTmt.png)
 
+The above NFA-based predicates enforce that behavior of the given symbols may only be executed if the NFA's accept the give words.
+
 In the future, groups will provide a method for combining and synchronizing NFAs. In future releases, multiple NFA's will be allowed in the same group and you can specify custom rules as to how to synchronize and combine them (This is something which is hardcoded at the moment for the GUI group which enforces JavaFX's GUI constraints where NFA's care combined in a particular way). At the moment, only one NFA is allowed per group and it is not possible to define synchronization / combination rules.
 
-The above NFA-based predicates enforce that behavior of the given symbols may only be executed if the NFA's accept the give words.
