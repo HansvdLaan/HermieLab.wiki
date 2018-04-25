@@ -32,7 +32,7 @@ public Bar bar;
 public Button baz;
 ```
 
-The above predicates enforce that the behavior tied to the input symbols (i.e. the annotated methods) can only be executed when the given predicates are true. This means that the behavior tied to "FooFunction" can only be executed by the SUL when the function tied to predicate "PredicateA" returns true, that the behavior tied to "Barfield.BarMethod" can only be executed by the SUL when the function tied to predicate "PredicateB" returns true and that the behavior tied to event handling of the press and release events by the BazButton can only be invoked on the SUL when PredicateA and predicateB are both true.
+The above predicates enforce that the behavior tied to the input symbols (i.e. the annotated methods) can only be executed when the given predicates are true. This means that the behavior tied to "FooFunction" can only be executed by the SUL when the function tied to predicate "PredicateA" returns true, that the behavior tied to "Barfield.BarMethod" can only be executed by the SUL when the function tied to predicate "PredicateB" returns true and that the behavior tied to event handling of the press and release events by the BazButton can only be invoked on the SUL when PredicateA and PredicateB are both true.
 
 ## NFA predicates
 ```java
