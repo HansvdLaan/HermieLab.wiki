@@ -7,7 +7,9 @@ In this tutorial, we will create a behavioral model of a simple music player. If
 
 Download the [Music Box Example](https://github.com/HansvdLaan/HermieLab-MusicBoxExample).
 
-During this tutorial, we're going to learn a behavioral model of a simple MVC-style music player. It has 3 Buttons, a Song button which when pressed starts a song, a Rhythm button which when pressed starts a rhythm and a Quit button which stops what is currently playing. A rhythm and a song can be played at the same time. Credits of this example go to Mariëlle Stoelinga at the University of Twente, she introduced this example in the course Testing Techniques.
+During this tutorial, we're going to learn a behavioral model of a simple MVC-style music player. It has 3 Buttons, a Song button which when pressed starts a song, a Rhythm button which when pressed starts a rhythm and a Quit button which stops what is currently playing. A rhythm and a song can be played at the same time. 
+
+Credits of this example go to Mariëlle Stoelinga at the University of Twente, she introduced this example in the course Testing Techniques.
 
 ## step 2: Annotate all the things!
 As a model, we want to capture which actions lead to which state of the music box. Given a certain combination of button presses, for example Song, Song, Rhythmn we want to know in which state the Music Box is.
