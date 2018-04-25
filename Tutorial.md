@@ -79,9 +79,7 @@ Congratulations, we have now provided all information our learning setup needs t
 ## step 3: Generate the setup
 To generate the setup, we have to perform 2 steps. First, we have to generate a settings file containing all the information necessary to generate the setup. Secondly we have to generate the components from this settings file. This can be done using annotation Processors. 
 
-First, add the `hermielab.processor.AnnotationsProcessor` to your annotations processors under build > plugins > plugin > annotationProcessors in the POM. <details>
-<summary>It should look like this:</summary>
-
+First, add the `hermielab.processor.AnnotationsProcessor` to your annotations processors under build > plugins > plugin > annotationProcessors in the POM. 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
     <build>
@@ -98,7 +96,6 @@ First, add the `hermielab.processor.AnnotationsProcessor` to your annotations pr
     [...]
 </project>
 ```
-</details>
 
 Run the following maven command: `mvn clean compile -X`. A settings file will then be generated. This settings file contains all information necessary for the next annotation processor to generate all the components that make up the learning setup. 
 
