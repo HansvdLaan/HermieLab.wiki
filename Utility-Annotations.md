@@ -27,7 +27,7 @@ public void b(String input) {
 ```
 
 ### @Predicate
-
+```java
 @ParameterGenerator(ID = "A")
 public boolean a(){
     //some code
