@@ -4,4 +4,4 @@ First, you annotate the SUL, run the `hermielab.processor.AnnotationsProcessor` 
 
 Secondly, you run the `hermielab.processor.BasicLearningSetupProcessor` annotation processor which generates the learning setup itself.
 
-Lastly, a manual tweak is often required to get the experiment to run sucessfully. In future versions, we hope to fully automatize this process. However, the moment, The SUL needs to be instantiated manually (which often can be achieved by instantiating a new instance of the class annotated with `@start`).
+Lastly, a few manual tweaks is often required to get the experiment to run successfully. We aim to automatize this process as much as possible. However, all applications are unique and might require non-standard tweaks to learn. The reason we generate code instead of hiding everything behind abstracts in the first place was to facilitate this. A tweak which is always required is that the SUL needs to be instantiated manually (which often can be achieved by instantiating a new instance of the class annotated with `@start`).
