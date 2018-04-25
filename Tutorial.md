@@ -49,17 +49,17 @@ Lastly, we will indicate which methods the learner should use as inputs of the m
 Whenever a button is pressed in a JavaFX application, a pressed event is generated and it will be captured by the event handlers of these buttons. Therefore, we will use the methods which are called on button pushes as input symbols. Annotate the event handler methods in `Controller` with the `@FunctionSymbol` annotation.
 
 ```java
-@FunctionSymbol(symbolID = "rhythmPushed", outputID = "state")
+@FunctionSymbol(symbolID = "rhythmPushed", outputID = "myState")
 public void rhythmPushed(ActionEvent actionEvent) {
     //code
 }
 
-@FunctionSymbol(symbolID = "songPushed", outputID = "state")
+@FunctionSymbol(symbolID = "songPushed", outputID = "myState")
 public void songPushed(ActionEvent actionEvent) {
     //code
 }
 
-@FunctionSymbol(symbolID = "quitPushed", outputID = "state")
+@FunctionSymbol(symbolID = "quitPushed", outputID = "myState")
 public void quitPushed(ActionEvent actionEvent) {
     //code
 }
@@ -68,7 +68,7 @@ public void quitPushed(ActionEvent actionEvent) {
 Note how we have set the outputID to "state". This is because we don't want to observe the output of this function but instead observe the state of the Music Box. OutputID tells the learner which method to call whenever this function has been executed to observe the state of the program. Annotate the `getState()` function in the Controller.
 
 ```java
-@OutputFunction(ID = "state")
+@OutputFunction(ID = "myState")
 public String getState() {
     //code
 }
@@ -129,11 +129,11 @@ Furthermore, Before we can actually invoke `start()` on `Main` at least one inst
 ```java
 @Override
 public void start() {
+    new Main();
     this.start0();
 }
 
 public void start0() {
-    new Main();
     try {
         ((Main) instance.getClassInstance(Main.class)).start(new Stage());
     } catch (Exception e) {
