@@ -24,7 +24,7 @@ public void quit() {
 The Initialize annotation is used to indicate which method should be called to initialize the SUL. This method will be called after the method annotated with Start.
 
 ```java
-@Initialize(order=1)
+@Initialize(order = 1)
 public void a() { 
     // code
 }
@@ -41,16 +41,21 @@ public void c() {
 ```
 
 ### @PreQuery
+The PreQuery annotation type is used to indicate which method should be called before each Query on the SUL as to ensure query equivalence.
 
 ### @PostQuery
+The PostQuery is used to indicate which method should be called after each Query on the SUL as to ensure query equivalence.
 
 ### @PreInputInvocation
+The PreInputInvocation annotation type is used to indicate which method should be called before any input method of any input symbol is invocated on the SUL as to ensure query equivalence.
 
 ### @PostInputInvocation
+The PostInputInvocation annotation type is used to indicate which method should be called after any input method of any input symbol is invocated on the SUL as to ensure query equivalence.
 
 ### @PreOutputInvocation
+The PreOutputInvocationannotation type is used to indicate which method should be called before any output method of any input symbol is invocated on the SUL as to ensure query equivalence.
 
 ### @PostOutputInvocation
-
+The PostOutputInvocationannotation type is used to indicate which method should be called after any output method of any input symbol is invocated on the SUL as to ensure query equivalence.
 
 
