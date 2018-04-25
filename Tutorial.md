@@ -65,7 +65,7 @@ public void quitPushed(ActionEvent actionEvent) {
 }
 ```
 
-Note how we have set the outputID to "state". This is because we don't want to observe the output of this function but instead observe the state of the Music Box. OutputID tells the learner which method to call whenever this function has been executed to observe the state of the program. Annotate the `getState()` function in the Controller.
+Note how we have set the outputID to "myState". This is because we don't want to observe the output of this function but instead observe the state of the Music Box. OutputID tells the learner which method to call whenever this function has been executed to observe the state of the program. Annotate the `getState()` function in the Controller.
 
 ```java
 @OutputFunction(ID = "myState")
