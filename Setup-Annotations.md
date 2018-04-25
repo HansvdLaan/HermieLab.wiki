@@ -11,15 +11,6 @@ public static void main(String[] args) throws Exception {
 }
 ```
 
-### @Shutdown
-The Shutdown annotation is used to indicate which method should be called to shut down the SUL.
-
-```java
-@Shutdown
-public void quit() {
-    System.exit(0);
-}
-```
 ### @Initialize
 The Initialize annotation is used to indicate which method should be called to initialize the SUL. This method will be called after the method annotated with Start. In the example below, the order in which the methods will be called is a(), c(), b().
 
@@ -39,6 +30,9 @@ public void c() {
     // code
 }
 ```
+
+### @Shutdown
+The Shutdown annotation is used to indicate which method should be called to shut down the SUL.
 
 ### @PreQuery
 The PreQuery annotation type is used to indicate which method should be called before each Query on the SUL as to ensure query equivalence.
