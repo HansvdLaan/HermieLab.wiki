@@ -67,7 +67,5 @@ They NFA's used to check input applicability will be generated during runtime. T
 
 In the above example, the SUL after it's initialized or reset can execute the behavior tied to FooFunction once, twice but not thrice. From that point on we can only execute the behavior tied to the handling of a BazButton_press or a BazButton_release. Additionally, because of the constraints imposed by myNFA2 we can only execute BarField_barMethod() twice. 
 
-WidgetNFAs use nfa-based predicates to enforce contraints imposed by 
-
 At the moment, groups aren't of much use. In the future, groups will provide a method for combining and synchronizing NFAs. In future releases, multiple NFA's will be allowed in the same group and you can specify custom rules as to how to synchronize and combine them (This is something which is hardcoded at the moment for the GUI group which enforces JavaFX's GUI constraints where NFA's care combined in a particular way). 
 
