@@ -108,7 +108,36 @@ A small explanation about the generated classes and components:
 
 Now we're almost ready to perform the learning experiment, they're just a few manual tweaks necessary before we can start. Often the learning experiment requires a few manual additions before an experiment can be started.The `quitpushed()`, `rhythmPushed()` and `songPushed()` functions are lacking arguments. This is because in step 4 we didn't specify any parameters for these functions. Since ActionEvent argument doesn't affect the workings of the function at all, we can just use null as a parameter for now. 
 
+```java
+public void quitPushed() {
+    ((Controller) instance.getClassInstance(Controller.class)).quitPushed(null);
+}
+
+public void rhythmPushed() {
+    ((Controller) instance.getClassInstance(Controller.class)).rhythmPushed(null);
+}
+
+public void songPushed() {
+    ((Controller) instance.getClassInstance(Controller.class)).songPushed(null);
+}
+```
+
 Furthermore, Before we can actually invoke `start()` on `Main` at least one instance of the `Main` class has to be instantiated so we can retrieve it with the `instance.getClassInstance()` method. Add `new Main()` before `this.start0()` in the `start()` method of the `Adapter`. Lastly, add a `new Stage()` parameter to the start method and catch the exceptions it might throw.
+
+```
+@Override
+public void start() {
+    this.start0();
+}
+
+public void start0() {
+    new Main();
+    try {
+        ((Main) instance.getClassInstance(Main.class)).start(new Stage());
+    } catch (Exception e) {
+        e.printStackTrace();
+    }
+}
 
 ## step 5: Set up a regression test
 TBA
