@@ -44,7 +44,7 @@ Often applications don't have such a handy function and some parts have to be re
 
 Lastly, we will indicate which methods the learner should use as inputs of the model and how we want to measure the effects of the method. 
 
-Whenever a button is pressed in a JavaFX application, a pressed event is generated and it will be captured by the event handlers of these buttons. Therefore, we will use the methods which are called on button pushes as input. Annotate the event handler methods in `Controller` with the `@FunctionSymbol` annotation.
+Whenever a button is pressed in a JavaFX application, a pressed event is generated and it will be captured by the event handlers of these buttons. Therefore, we will use the methods which are called on button pushes as input symbols. Annotate the event handler methods in `Controller` with the `@FunctionSymbol` annotation.
 
 ```java
 @FunctionSymbol(symbolID = "rhythmPushed", outputID = "state")
@@ -63,7 +63,7 @@ public void quitPushed(ActionEvent actionEvent) {
 }
 ```
 
-Note how we have set the outputID to "state". This is because we don't want to observe the output of this function but instead observe the state of the Music Box. outputID tells the learner which method to call whenever this function has been executed to observe the state of the program. Annotate the `getState()` function in the Controller.
+Note how we have set the outputID to "state". This is because we don't want to observe the output of this function but instead observe the state of the Music Box. OutputID tells the learner which method to call whenever this function has been executed to observe the state of the program. Annotate the `getState()` function in the Controller.
 
 ```java
 @OutputFunction(ID = "state")
@@ -72,7 +72,7 @@ public String getState() {
 }
 ```
 
-Now the learner knows that it should call this method to observe the state of the program.
+Now the learner knows that it should call this method to observe the state of the program. If we would've left the default value of outputID or used "this" as outputID we would've taken the output of the methods as the output of the symbol.
 
 Congratulations, we have now provided all information our learning setup needs to successfully learn a model of our program. We can start generating the setup!
 
