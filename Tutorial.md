@@ -81,20 +81,13 @@ To generate the setup, we have to perform 2 steps. First, we have to generate a 
 
 First, add the `hermielab.processor.AnnotationsProcessor` to your annotations processors under build > plugins > plugin > annotationProcessors in the POM. 
 ```xml
-<?xml version="1.0" encoding="UTF-8"?>
-    <build>
-        <plugins>
-            <plugin>
-                [...]
-                    <annotationProcessors>
-                        <annotationProcessor>hermielab.processor.AnnotationsProcessor</annotationProcessor>
-                    </annotationProcessors>
-                [...]         
-            </plugin>
-        </plugins>
-    </build>
+<plugin>
     [...]
-</project>
+    <annotationProcessors>
+        <annotationProcessor>hermielab.processor.AnnotationsProcessor</annotationProcessor>
+    </annotationProcessors>
+    [...]         
+</plugin>
 ```
 
 Run the following maven command: `mvn clean compile -X`. A settings file will then be generated. This settings file contains all information necessary for the next annotation processor to generate all the components that make up the learning setup. 
