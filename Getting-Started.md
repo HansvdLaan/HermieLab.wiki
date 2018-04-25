@@ -131,7 +131,7 @@ the learning setups -->
     </dependencies>
 ```
 
-##Jflap
+## Jflap
 JFLAP relies on jitpack.io instead of maven central to deliver artifacts. Just add the following snippet to your pom.xml file to use the jitpack repository:
 ```xml
 <repository>
