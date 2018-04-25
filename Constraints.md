@@ -36,18 +36,23 @@ The above predicates enforce that the behavior tied to the input symbols (i.e. t
 
 ## NFA predicates
 ```java
-@FunctionSymbol(symbolID = "FooFunction", predicates = {"PredicateA"})
+@FunctionSymbol(symbolID = "FooFunction", nfapredicates = {"myNFA#NFAFile[T1]#TestGroup"})
 public void foo() {
     // some code
 }
 
 @FieldMethodSymbol(fieldID = "BarField", outputIDs = {"output"}, 
-    fieldMethods = {"BarMethod()"}, predicates = {"PredicateB"})
+    fieldMethods = {"BarMethod()"}, nfapredicates = {"myNFA#NFAFile[T2]#TestGroup", 
+    "myNFA2#NFAFile2[X]#TestGroup2"})
 public Bar bar;
 
 
 @WidgetSymbol(widgetID = "BazButton", outputIDs = {"output"}, 
     events = {"press", "release"},
-    predicates = {"PredicateA","PredicateB"})
+    nfapredicates = {"myNFA#NFAFile[T2]#TestGroup"})
 public Button baz;
 ```
+
+
+
+The above NFA-based predicates enforce that behavior of the given symbols may only be executed if the NFA's accept the give words.
