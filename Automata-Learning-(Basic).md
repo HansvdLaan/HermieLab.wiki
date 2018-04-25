@@ -14,7 +14,7 @@ Above an example SUL is shown. We have a small GUI-Program with one button and a
 
 To perform a learning experiment a learning setup is required. Learning setup generally consists of 2 components: a Learner and a Teacher. 
 
-The Leaner questions the Teacher and reasons about the observed output. The Teacher answers the queries of the Learner. The Teacher is either the SUL itself or, more often, an adapter to the SUL. This is because in general, a SUL has no interface to apply the queries. After each query, the Teacher resets the program to its initial state. This is last part is very important since all queries must be independent. (Watch out when building your learning experiment, forgetting to reset and  faulty resets are the cause of many "bugs").
+The Learner questions the Teacher and reasons about the observed output. The Teacher answers the queries of the Learner. The Teacher is either the SUL itself or, more often, an adapter to the SUL. This is because in general, a SUL has no interface to apply the queries. After each query, the Teacher resets the program to its initial state. This is last part is very important since all queries must be independent. (Watch out when building your learning experiment, forgetting to reset and  faulty resets are the cause of many "bugs").
 
 If we generate a learning setup for our exampe SUL, we have also Learner who will generate queries, consisting of input symbols from our SULs input alphabet, based on some learning algorithm we have specified. 
 
