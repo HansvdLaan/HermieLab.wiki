@@ -20,7 +20,7 @@
 
 [[Utility Annotations]]
 
-[[Constraints]]
+[[Predicates]]
 
 # Experiments
 [[Basic Experiments]]
