@@ -52,7 +52,9 @@ public Bar bar;
     nfapredicates = {"myNFA#NFAFile[T2]#MyGroup"})
 public Button baz;
 ```
-NFA predicates are quity tricky. They are constructed in the form ` costum_nfa_ID#nfa_file_name[transition_label]#nfa_group`, where:
+NFA predicates are quite tricky. The enforce that an input symbol's behavior can only be executed by the SUL if and only if the groups of NFA's accept the word containing all input symbols leading up and including the latest input symbol. 
+
+They are constructed in the form `costum_nfa_ID#nfa_file_name[transition_label]#nfa_group`, where:
 
 * `costum_nfa_ID` is the ID of the NFA generated from a template NFA,
 * `nfa_file_name` is the filename of the template NFA,
@@ -61,11 +63,11 @@ NFA predicates are quity tricky. They are constructed in the form ` costum_nfa_I
 
 ![NFA_Example](https://imgur.com/L0Rfd3c.png)
 
-They NFA's used to check input applicability will be generated during runtime. Template NFA's can be created with JFLAP([GUI](http://www.jflap.org/jflaptmp/)/[CLI](https://github.com/citiususc/jflap-lib)) should be in the same folder as the checkers.xml file. Multiple symbols can make use of the same transitions. If a transition label isn't replaced with the ID of a symbol, it will be replaced with a λ-step. An input symbol's behavior can only be executed by the SUL if and only if the groups of NFA's accept the word containing all input symbols leading up and including the latest input symbol. 
+They NFA's used to check input applicability will be generated during runtime. Template NFA's can be created with JFLAP([GUI](http://www.jflap.org/jflaptmp/)/[CLI](https://github.com/citiususc/jflap-lib)) should be in the same folder as the checkers.xml file. Multiple symbols can make use of the same transitions. If a transition label isn't replaced with the ID of a symbol, it will be replaced with a λ-step.  
 
-For example, the SUL of which we annotated parts in the example we can execute the behavior tied to FooFunction once, twice but not thrice. From that point on we can only execute the behavior tied to the handling of a BazButton_press or a BazButton_release. Additionally, because of the constraints imposed by myNFA2 we can only execute BarField_barMethod() twice. 
+In the above example, the SUL after it's initialize or reset can execute the behavior tied to FooFunction once, twice but not thrice. From that point on we can only execute the behavior tied to the handling of a BazButton_press or a BazButton_release. Additionally, because of the constraints imposed by myNFA2 we can only execute BarField_barMethod() twice. 
 
-The above NFA-based predicates enforce that behavior of the given symbols may only be executed if the NFA's accept the give words.
+
 
 In the future, groups will provide a method for combining and synchronizing NFAs. In future releases, multiple NFA's will be allowed in the same group and you can specify custom rules as to how to synchronize and combine them (This is something which is hardcoded at the moment for the GUI group which enforces JavaFX's GUI constraints where NFA's care combined in a particular way). At the moment, only one NFA is allowed per group and it is not yet possible to define synchronization/combination rules.
 
