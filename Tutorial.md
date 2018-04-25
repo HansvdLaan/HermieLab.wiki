@@ -7,7 +7,7 @@ In this tutorial, we will create a behavioral model of a simple music player. If
 
 Download the [Music Box Example](https://github.com/HansvdLaan/HermieLab-MusicBoxExample).
 
-During this tutorial, we're going to learn a behavioral model of a simple MVC-style music player. It has 3 Buttons, a Song button which when pressed starts a song, a Rhythm button which when pressed starts a rhythm and a Quit button which stops what is currently playing. A rhythm and a song can be played at the same time. You can download the example from here: [Music Box Example](https://github.com/HansvdLaan/HermieLab-MusicBoxExample). 
+During this tutorial, we're going to learn a behavioral model of a simple MVC-style music player. It has 3 Buttons, a Song button which when pressed starts a song, a Rhythm button which when pressed starts a rhythm and a Quit button which stops what is currently playing. A rhythm and a song can be played at the same time. 
 
 ## step 2: Annotate all the things!
 As a model, we want to capture which actions lead to which state of the music box. Given a certain combination of button presses, for example Song, Song, Rhythmn we want to know in which state the Music Box is.
@@ -79,253 +79,24 @@ Congratulations, we have now provided all information our learning setup needs t
 ## step 3: Generate the setup
 To generate the setup, we have to perform 2 steps. First, we have to generate a settings file containing all the information necessary to generate the setup. Secondly we have to generate the components from this settings file. This can be done using annotation Processors. 
 
-First, add the `hermielab.processor.AnnotationsProcessor` to your annotations processors. 
+First, add the `hermielab.processor.AnnotationsProcessor` to your annotations processors under build > plugins > plugin > annotationProcessors in the POM. 
 <details>
-<summary>Your POM then should look like this:</summary>
+<summary>It should look like this:</summary>
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0"
-         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
-    <modelVersion>4.0.0</modelVersion>
-
-    <groupId>groupId</groupId>
-    <artifactId>TTMusicPlayerDemo</artifactId>
-    <version>1.0-SNAPSHOT</version>
-
-    <properties>
-        <graphwalker.version>3.4.2</graphwalker.version>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
-    </properties>
-
     <build>
         <plugins>
             <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.6.1</version>
-                <configuration>
-                    <source>1.8</source>
-                    <target>1.8</target>
-                    <encoding>UTF-8</encoding>
-                    <showWarnings>true</showWarnings>
+                [...]
                     <annotationProcessors>
-                        <!--<annotationProcessor>hermielab.processor.AnnotationsProcessor</annotationProcessor>-->
-                        <annotationProcessor>hermielab.processor.BasicLearningSetupProcessor</annotationProcessor>
+                        <annotationProcessor>hermielab.processor.AnnotationsProcessor</annotationProcessor>
                     </annotationProcessors>
-                </configuration>
-
-            </plugin>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-resources-plugin</artifactId>
-                <version>3.0.2</version>
-                <configuration>
-                    <encoding>UTF-8</encoding>
-                </configuration>
-            </plugin>
-            <plugin>
-                <groupId>org.graphwalker</groupId>
-                <artifactId>graphwalker-maven-plugin</artifactId>
-                <version>${graphwalker.version}</version>
-                <!-- Bind goals to the default lifecycle -->
-                <executions>
-                    <execution>
-                        <id>generate-test-sources</id>
-                        <phase>generate-test-sources</phase>
-                        <goals>
-                            <goal>generate-test-sources</goal>
-                        </goals>
-                    </execution>
-                    <execution>
-                        <id>test</id>
-                        <phase>test</phase>
-                        <goals>
-                            <goal>test</goal>
-                        </goals>
-                    </execution>
-                </executions>
+                [...]         
             </plugin>
         </plugins>
     </build>
-
-    <dependencyManagement>
-        <dependencies>
-            <!--
-                Import all dependencies declared by LearnLib. This also
-                imports all automatalib dependencies in a matching
-                version.
-            -->
-            <dependency>
-                <groupId>de.learnlib</groupId>
-                <artifactId>learnlib-parent</artifactId>
-                <version>0.12.0</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
-        </dependencies>
-    </dependencyManagement>
-
-    <dependencies>
-
-        <dependency>
-            <groupId>hansvdlaan.hermielab</groupId>
-            <artifactId>annotations</artifactId>
-            <version>0.1-SNAPSHOT</version>
-        </dependency>
-
-        <dependency>
-            <groupId>hansvdlaan.hermielab</groupId>
-            <artifactId>processor</artifactId>
-            <version>0.1-SNAPSHOT</version>
-        </dependency>
-
-        <!-- For the annotatation unit testing -->
-        <dependency>
-            <groupId>com.google.testing.compile</groupId>
-            <artifactId>compile-testing</artifactId>
-            <version>0.13</version>
-            <scope>test</scope>
-        </dependency>
-
-        <!-- Basic LearnLib functionalities -->
-        <dependency>
-            <groupId>de.learnlib</groupId>
-            <artifactId>learnlib-core</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>de.learnlib</groupId>
-            <artifactId>learnlib-counterexamples</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>de.learnlib</groupId>
-            <artifactId>learnlib-basic-eqtests</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>de.learnlib</groupId>
-            <artifactId>learnlib-simulator</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>de.learnlib</groupId>
-            <artifactId>learnlib-drivers-basic</artifactId>
-        </dependency>
-
-        <!-- A cache filter eliminates duplicate queries -->
-        <dependency>
-            <groupId>de.learnlib</groupId>
-            <artifactId>learnlib-cache</artifactId>
-        </dependency>
-
-        <!-- Dependencies for commonly used learning algorithms -->
-        <dependency>
-            <groupId>de.learnlib</groupId>
-            <artifactId>learnlib-lstar-generic</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>de.learnlib</groupId>
-            <artifactId>learnlib-ttt</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>de.learnlib</groupId>
-            <artifactId>learnlib-dhc</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>de.learnlib</groupId>
-            <artifactId>learnlib-discrimination-tree</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>de.learnlib</groupId>
-            <artifactId>learnlib-kearns-vazirani</artifactId>
-        </dependency>
-
-        <!-- Example automata that ship with LearnLib -->
-        <dependency>
-            <groupId>de.learnlib.testsupport</groupId>
-            <artifactId>learnlib-learning-examples</artifactId>
-            <scope>compile</scope>
-        </dependency>
-
-        <!-- For visualization purposes -->
-        <dependency>
-            <groupId>net.automatalib</groupId>
-            <artifactId>automata-commons-dotutil</artifactId>
-        </dependency>
-
-        <dependency>
-            <groupId>net.automatalib</groupId>
-            <artifactId>automata-jung-visualizer</artifactId>
-            <scope>runtime</scope>
-        </dependency>
-
-        <dependency>
-            <groupId>org.javassist</groupId>
-            <artifactId>javassist</artifactId>
-            <version>3.20.0-GA</version>
-        </dependency>
-
-        <dependency>
-            <groupId>org.graphstream</groupId>
-            <artifactId>gs-core</artifactId>
-            <version>1.3.1-SNAPSHOT</version>
-            <scope>system</scope>
-            <systemPath>${project.basedir}/lib/gs-core-1.3.1-SNAPSHOT.jar</systemPath>
-        </dependency>
-
-        <dependency>
-            <groupId>Jflap</groupId>
-            <artifactId>Jflap</artifactId>
-            <version>1.7.0</version>
-            <scope>system</scope>
-            <systemPath>${project.basedir}/src/main/resources/jflaplib-cli-1.3-bundle.jar</systemPath>
-        </dependency>
-
-        <dependency>
-            <groupId>org.graphwalker</groupId>
-            <artifactId>graphwalker-core</artifactId>
-            <version>${graphwalker.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.graphwalker</groupId>
-            <artifactId>graphwalker-io</artifactId>
-            <version>${graphwalker.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.graphwalker</groupId>
-            <artifactId>graphwalker-java</artifactId>
-            <version>${graphwalker.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.graphwalker</groupId>
-            <artifactId>graphwalker-maven-plugin</artifactId>
-            <version>${graphwalker.version}</version>
-        </dependency>
-
-
-        <!-- https://mvnrepository.com/artifact/junit/junit -->
-        <dependency>
-            <groupId>junit</groupId>
-            <artifactId>junit</artifactId>
-            <version>4.12</version>
-            <scope>test</scope>
-        </dependency>
-        <dependency>
-            <groupId>junit</groupId>
-            <artifactId>junit</artifactId>
-            <version>4.12</version>
-        </dependency>
-
-
-    </dependencies>
+    [...]
 </project>
 ```
 </details>
