@@ -36,28 +36,18 @@ The above predicates enforce that the behavior tied to the input symbols (i.e. t
 
 ## NFA predicates
 ```java
-@Predicate(ID = "PredicateA")
-    public boolean predA(){
-        //some code
-    };
+@FunctionSymbol(symbolID = "FooFunction", predicates = {"PredicateA"})
+public void foo() {
+    // some code
+}
 
-    @Predicate(ID = "PredicateB")
-    public boolean predB(){
-        //some code
-    };
-
-    @FunctionSymbol(symbolID = "FooFunction", predicates = {"PredicateA"})
-    public void foo() {
-        // some code
-    }
-
-    @FieldMethodSymbol(fieldID = "BarField", outputIDs = {"output"}, 
-            fieldMethods = {"BarMethod()"}, predicates = {"PredicateB"})
-    public Bar bar;
+@FieldMethodSymbol(fieldID = "BarField", outputIDs = {"output"}, 
+    fieldMethods = {"BarMethod()"}, predicates = {"PredicateB"})
+public Bar bar;
 
 
-    @WidgetSymbol(widgetID = "BazButton", outputIDs = {"output"}, 
-            events = {"press", "release"},
-            predicates = {"PredicateA","PredicateB"})
-    public Button baz;
+@WidgetSymbol(widgetID = "BazButton", outputIDs = {"output"}, 
+    events = {"press", "release"},
+    predicates = {"PredicateA","PredicateB"})
+public Button baz;
 ```
