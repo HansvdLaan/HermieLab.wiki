@@ -2,20 +2,17 @@ Welcome! This tutorial was designed those who are completely new to the field of
 
 In this tutorial, we will create a behavioral model of a simple music player. If you haven't got any experience with automata learning, please first read this [short introduction](https://github.com/HansvdLaan/HermieLab/wiki/Automata-Learning-%28Basic%29). At the end of this tutorial, you'll understand the HermieLab and will be able to use it effectively in your projects.
 
-## step 1: Install HermieLab
-See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Started).
-
-## step 2: Download the Music Box Example
+## step 1: Download the Music Box Example
 //TODO: Add image of Music Box Example
 
 Download the [Music Box Example](https://github.com/HansvdLaan/HermieLab-MusicBoxExample).
 
 During this tutorial, we're going to learn a behavioral model of a simple MVC-style music player. It has 3 Buttons, a Song button which when pressed starts a song, a Rhythm button which when pressed starts a rhythm and a Quit button which stops what is currently playing. A rhythm and a song can be played at the same time.
 
-## step 3: Add maven dependencies
+## step 2: Add maven dependencies
 See [Getting Started](https://github.com/HansvdLaan/HermieLab/wiki/Getting-Started).
 
-## step 4: Annotate all the things!
+## step 3: Annotate all the things!
 As a model, we want to capture which actions lead to which state of the music box. Given a certain combination of button presses, for example Song, Song, Rhythmn we want to know in which state the Music Box is.
 
 To generate a learner setup which can learn this model, we need to provide it with 5 critical pieces of information. We need to indicate:
@@ -82,7 +79,7 @@ Now the learner knows that it should call this method to observe the state of th
 
 Congratulations, we have now provided all information our learning setup needs to successfully learn a model of our program. We can start generating the setup!
 
-## step 5: Generate the setup
+## step 4: Generate the setup
 To generate the setup, we have to perform 2 steps. First, we have to generate a settings file containing all the information necessary to generate the setup. Secondly we have to generate the components from this settings file. This can be done using annotation Processors. 
 
 First, add the `hermielab.processor.AnnotationsProcessor` to your annotations processors. 
@@ -341,7 +338,7 @@ Run the following maven command: `mvn clean compile -X`. A settings file will th
 Swap out the first annotation processor with the other annotation processor:
 `hermielab.processor.BasicLearningSetupProcessor`. Rerun `mvn clean compile -X`. Afterwards, a package named 'hermielab' will appear in your target > generated-sources > annotations folder. This contains all the components necessary to create and run a learning experiment together with a small demo experiment.
 
-## step 6: Create and run the experiment
+## step 5: Create and run the experiment
 Create a new package called experiment and move the `Experiment`, `ApplicationAdapter`, `ApplicationInjector` and the 3 generated xml files from the hermielab package to this new package. This is to prevent the generated code being removed after you recompile the project.
 
 A small explanation about the generated classes and components:
@@ -356,10 +353,10 @@ Now we're almost ready to perform the learning experiment, they're just a few ma
 
 Furthermore, Before we can actually invoke `start()` on `Main` at least one instance of the `Main` class has to be instantiated so we can retrieve it with the `instance.getClassInstance()` method. Add `new Main()` before `this.start0()` in the `start()` method of the `Adapter`. Lastly, add a `new Stage()` parameter to the start method and catch the exceptions it might throw.
 
-## step 7: Set up a regression test
+## step 6: Set up a regression test
 TBA
 
-## step 8: Prove your player works correctly
+## step 7: Prove your player works correctly
 TBA
 
 ## extra: Learn how to play a song (DFA)
