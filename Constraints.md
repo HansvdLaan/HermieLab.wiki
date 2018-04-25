@@ -22,7 +22,7 @@ public void foo() {
 }
 
 @FieldMethodSymbol(fieldID = "BarField", outputIDs = {"output"}, 
-    fieldMethods = {"BarMethod()"}, predicates = {"PredicateB"})
+    fieldMethods = {"barMethod()"}, predicates = {"PredicateB"})
 public Bar bar;
 
 
@@ -42,7 +42,7 @@ public void foo() {
 }
 
 @FieldMethodSymbol(fieldID = "BarField", outputIDs = {"output"}, 
-    fieldMethods = {"BarMethod()"}, nfapredicates = {"myNFA#NFAFile[T2]#TestGroup", 
+    fieldMethods = {"barMethod()"}, nfapredicates = {"myNFA#NFAFile[T2]#TestGroup", 
     "myNFA2#NFAFile2[X]#TestGroup2"})
 public Bar bar;
 
