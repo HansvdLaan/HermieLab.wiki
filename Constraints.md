@@ -63,8 +63,7 @@ NFA predicates are quity tricky. They are constructed in the form ` costum_nfa_I
 
 They NFA's used to check input applicability will be generated during runtime. Template NFA's can be created with JFLAP([GUI](http://www.jflap.org/jflaptmp/)/[CLI](https://github.com/citiususc/jflap-lib)) should be in the same folder as the checkers.xml file. Multiple symbols can make use of the same transitions. If a transition label isn't replaced with the ID of a symbol, it will be replaced with a λ-step. An input symbol's behavior can only be executed by the SUL if and only if the groups of NFA's accept the word containing all input symbols leading up and including the latest input symbol. 
 
-During runtime, the myNFA and myNFA2 NFAs will be generated. 
-
+For example, the SUL of which we annotated parts in the example we can execute the behavior tied to FooFunction once, twice but not thrice. From that point on we can only execute the behavior tied to the handling of a BazButton_press or a BazButton_release. Additionally, because of the constraints imposed by myNFA2 we can only execute BarField_barMethod() twice. 
 
 The above NFA-based predicates enforce that behavior of the given symbols may only be executed if the NFA's accept the give words.
 
