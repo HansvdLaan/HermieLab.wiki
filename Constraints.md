@@ -65,9 +65,9 @@ They are constructed in the form `costum_nfa_ID#nfa_file_name[transition_label]#
 
 They NFA's used to check input applicability will be generated during runtime. Template NFA's can be created with JFLAP([GUI](http://www.jflap.org/jflaptmp/)/[CLI](https://github.com/citiususc/jflap-lib)) should be in the same folder as the checkers.xml file. Multiple symbols can make use of the same transitions. If a transition label isn't replaced with the ID of a symbol, it will be replaced with a λ-step.  
 
-In the above example, the SUL after it's initialize or reset can execute the behavior tied to FooFunction once, twice but not thrice. From that point on we can only execute the behavior tied to the handling of a BazButton_press or a BazButton_release. Additionally, because of the constraints imposed by myNFA2 we can only execute BarField_barMethod() twice. 
+In the above example, the SUL after it's initialized or reset can execute the behavior tied to FooFunction once, twice but not thrice. From that point on we can only execute the behavior tied to the handling of a BazButton_press or a BazButton_release. Additionally, because of the constraints imposed by myNFA2 we can only execute BarField_barMethod() twice. 
 
+WidgetNFAs use nfa-based predicates to enforce contraints imposed by 
 
-
-In the future, groups will provide a method for combining and synchronizing NFAs. In future releases, multiple NFA's will be allowed in the same group and you can specify custom rules as to how to synchronize and combine them (This is something which is hardcoded at the moment for the GUI group which enforces JavaFX's GUI constraints where NFA's care combined in a particular way). At the moment, only one NFA is allowed per group and it is not yet possible to define synchronization/combination rules.
+At the moment, groups aren't of much use. In the future, groups will provide a method for combining and synchronizing NFAs. In future releases, multiple NFA's will be allowed in the same group and you can specify custom rules as to how to synchronize and combine them (This is something which is hardcoded at the moment for the GUI group which enforces JavaFX's GUI constraints where NFA's care combined in a particular way). 
 
