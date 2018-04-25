@@ -3,11 +3,11 @@ These are the annotations which can be used to help build the learning setups. B
 ### @Parameter
 ```java
 @Parameter(ID = "A")
-public boolean a;
+public String a;
 };
     
 @FunctionSymbol(symbolID = "B", parameters = {"A"})
-public void b(boolean input) {
+public void b(String input) {
     // some code
 }
 ```
@@ -16,15 +16,25 @@ public void b(boolean input) {
 ```java
 
 @ParameterGenerator(ID = "A")
-public boolean a(){
+public String a(){
     //some code
 };
     
 @FunctionSymbol(symbolID = "B", parameters = {"A"})
-public void b(boolean input) {
+public void b(String input) {
     // some code
 }
-
 ```
 
 ### @Predicate
+
+@ParameterGenerator(ID = "A")
+public boolean a(){
+    //some code
+};
+    
+@FunctionSymbol(symbolID = "B", predicates = {"A"})
+public void b() {
+    // some code
+}
+```
