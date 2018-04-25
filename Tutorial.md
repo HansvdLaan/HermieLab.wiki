@@ -140,7 +140,7 @@ public void start0() {
 }
 ```
 
-Congratulations, you now have a working learning setup! Run the experiment (`Experiment.start()`) and observe the learned model. You can copy and paste the learned model into [GraphViz](http://www.webgraphviz.com/) to visualize it.
+Congratulations, you now have a working learning setup! Comment out the <annotationProcessors> and <annotationProcessor> elements from your POM, run the experiment and observe the learned model. You can copy and paste the learned model into [GraphViz](http://www.webgraphviz.com/) to visualize it.
 ## step 5: Set up a regression test
 TBA
 
