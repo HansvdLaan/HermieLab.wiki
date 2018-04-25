@@ -26,7 +26,8 @@ We have 2 kinds of predicates, "regular" predicates and NFA-based predicates. Bo
     public Bar bar;
 
 
-    @WidgetSymbol(widgetID = "BazButton", outputIDs = {"output"}, events = {"press", "release"},
+    @WidgetSymbol(widgetID = "BazButton", outputIDs = {"output"}, 
+            events = {"press", "release"},
             predicates = {"PredicateA","PredicateB"}, 
             nfapredicates = {"nfa1#DummyNFA[Transition3]#TEST"})
     public Button baz;
