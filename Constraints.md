@@ -59,7 +59,7 @@ NFA predicates are quity tricky. They are constructed in the form ` costum_nfa_I
 * `transition_label` is the label which should be replaced with the ID of the symbol,
 * `Group` is the group to which this NFA belongs. 
 
-The template NFA's can be created with JFLAP([GUI editor](http://www.jflap.org/jflaptmp/)/[CLI & library](https://github.com/citiususc/jflap-lib) ) should be in the same folder as the checker.xml file.
+The template NFA's can be created with JFLAP([GUI](http://www.jflap.org/jflaptmp/)/[CLI](https://github.com/citiususc/jflap-lib)) should be in the same folder as the checker.xml file.
 
 ![NFA_Example](https://imgur.com/L0Rfd3c.png)
 
