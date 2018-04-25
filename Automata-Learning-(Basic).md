@@ -25,8 +25,8 @@ When we want to learn a model of the SUL, we start the experiment. When the expe
 When the Learner thinks it has successfully learned the model, it performs a 'check' with the teacher who will either confirm he has correctly learned the SUL or it will give him a counterexample showing why the model is wrong and the Learner. When this happens will just continue the learning process until the teacher will agree with our learned model. (More about this 'check' is explained in [Advanced](https://github.com/HansvdLaan/HermieLab/wiki/Automata-Learning-%28Advanced%29)).
 
 ## Learned Models
-//TODO: Image of a Mealy Machine and DFA of the example System.
+![Example Mealy Machine and DFA](https://imgur.com/bokD1NV.png)
 
-The models we learn are Finite State Machines (FSMs). Currently, HermieLab supports learning 2 kinds of FSMs, namely Deterministic Finite Automatons (DFAs) and Mealy Machines. Finite State Machines have been around even before the inception of software engineering, therefore a lot has been written on FSMs. Instead of explaining everything here I suggest you check out X, Y or Z. [Y] 
+The models we can learn are Finite State Machines (FSMs). Currently, HermieLab supports learning 2 kinds of FSMs, namely Deterministic Finite Automatons (DFAs) and Mealy Machines. Finite State Machines have been around even before the inception of software engineering, therefore a lot has been written on FSMs. Instead of explaining everything here I suggest you check out X, Y or Z. [Y] 
 
-Using finite state models in the design and testing of software and hardware has been long established and is considered a standard practice today. A good example of a model based testing tool is [GraphWalker](http://graphwalker.github.io/), a tool used by Spotify to test it's desktop and web player. 
+Using finite state models in the design and testing of software and hardware has been long established and is considered a standard practice today. A good example of a model-based testing tool is [GraphWalker](http://graphwalker.github.io/), a tool used by Spotify to test it's desktop and web player. 
