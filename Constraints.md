@@ -36,20 +36,20 @@ The above predicates enforce that the behavior tied to the input symbols (i.e. t
 
 ## NFA predicates
 ```java
-@FunctionSymbol(symbolID = "FooFunction", nfapredicates = {"myNFA#NFAFile[T1]#TestGroup"})
+@FunctionSymbol(symbolID = "FooFunction", nfapredicates = {"myNFA#NFAFile[T1]#MyGroup"})
 public void foo() {
     // some code
 }
 
 @FieldMethodSymbol(fieldID = "BarField", outputIDs = {"output"}, 
-    fieldMethods = {"barMethod()"}, nfapredicates = {"myNFA#NFAFile[T2]#TestGroup", 
-    "myNFA2#NFAFile2[X]#TestGroup2"})
+    fieldMethods = {"barMethod()"}, nfapredicates = {"myNFA#NFAFile[T2]#MyGroup", 
+    "myNFA2#NFAFile2[X]#MyGroup2"})
 public Bar bar;
 
 
 @WidgetSymbol(widgetID = "BazButton", outputIDs = {"output"}, 
     events = {"press", "release"},
-    nfapredicates = {"myNFA#NFAFile[T2]#TestGroup"})
+    nfapredicates = {"myNFA#NFAFile[T2]#MyGroup"})
 public Button baz;
 ```
 NFA predicates are quity tricky. They are constructed in the form ` costum_nfa_ID#nfa_file_name[transition_label]#nfa_group` Where:
