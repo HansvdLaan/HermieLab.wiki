@@ -52,16 +52,19 @@ public Bar bar;
     nfapredicates = {"myNFA#NFAFile[T2]#MyGroup"})
 public Button baz;
 ```
-NFA predicates are quity tricky. They are constructed in the form ` costum_nfa_ID#nfa_file_name[transition_label]#nfa_group` Where:
+NFA predicates are quity tricky. They are constructed in the form ` costum_nfa_ID#nfa_file_name[transition_label]#nfa_group`, where:
 
 * `costum_nfa_ID` is the ID of the NFA generated from a template NFA,
 * `nfa_file_name` is the filename of the template NFA,
 * `transition_label` is the label which should be replaced with the ID of the symbol,
 * `Group` is the group to which this NFA belongs. 
 
-The template NFA's can be created with JFLAP([GUI](http://www.jflap.org/jflaptmp/)/[CLI](https://github.com/citiususc/jflap-lib)) should be in the same folder as the checkers.xml file.
+They NFA's used to check input applicability will be generated during runtime. Template NFA's can be created with JFLAP([GUI](http://www.jflap.org/jflaptmp/)/[CLI](https://github.com/citiususc/jflap-lib)) should be in the same folder as the checkers.xml file. Multiple symbols can make use of the same transitions. If a transition label isn't replaced with the ID of a symbol, it will be replaced with a λ-step.
 
 ![NFA_Example](https://imgur.com/L0Rfd3c.png)
+
+
+
 
 The above NFA-based predicates enforce that behavior of the given symbols may only be executed if the NFA's accept the give words.
 
