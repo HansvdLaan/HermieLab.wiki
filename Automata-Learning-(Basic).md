@@ -25,7 +25,7 @@ When we want to learn a model of the SUL, we start the experiment. When the expe
 When the Learner thinks it has successfully learned the model, it performs a 'check' with the teacher who will either confirm he has correctly learned the SUL or it will give him a counterexample showing why the model is wrong and the Learner. When this happens will just continue the learning process until the teacher will agree with our learned model. (More about this 'check' is explained in [Advanced](https://github.com/HansvdLaan/HermieLab/wiki/Automata-Learning-%28Advanced%29)).
 
 ## Learned Models
-![Example Mealy Machine and DFA](https://imgur.com/bokD1NV.png)
+![Example Mealy Machine and DFA](https://imgur.com/WaoLtTk.png)
 
 The models we can learn are Finite State Machines (FSMs). Currently, HermieLab supports learning 2 kinds of FSMs, namely Deterministic Finite Automatons (DFAs) and Mealy Machines. Finite State Machines have been around even before the inception of software engineering, therefore a lot has been written on FSMs. Instead of explaining everything here I suggest you check out X, Y or Z. [Y] 
 
