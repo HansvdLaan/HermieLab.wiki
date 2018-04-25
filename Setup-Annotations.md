@@ -21,7 +21,7 @@ public void quit() {
 }
 ```
 ### @Initialize
-The Initialize annotation is used to indicate which method should be called to initialize the SUL. This method will be called after the method annotated with Start.
+The Initialize annotation is used to indicate which method should be called to initialize the SUL. This method will be called after the method annotated with Start. In the example below, the order in which the methods will be called is a(), c(), b().
 
 ```java
 @Initialize(order = 1)
