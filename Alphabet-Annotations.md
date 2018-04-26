@@ -6,6 +6,11 @@ Examples of parameters are: int:5, string:some_string, char:v and javaFX:mouse_p
 ### @FunctionSymbol
 The FunctionSymbol annotation is used to create a new input symbol for this function.
 
+@FunctionSymbol(symbolID = "FooFunction", predicates = {"PredicateA"})
+public void foo() {
+    // some code
+}
+
 ### @FieldMethodSymbol
 The FieldMethodSymbol annotation is used to create input symbols for methods which could be executed on this field. For example, if you have got a field 'Button b' in your class, you can annotate it with this annotation and create an input symbol for methods executable on this field such as setVisible(boolean).
 
