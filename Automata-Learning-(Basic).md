@@ -1,5 +1,5 @@
 # How do we actually generate models?
-To start learning behavioral models, it's useful to know a bit more about the techniques behind it. The learning setups HermieLab generates make use of a technique called automata learning to learn models. In this wiki, we will only summarise the basic concepts; a more detailed explanation and discussion can be found in [1].
+To start learning behavioral models, it's useful to know a bit more about the techniques behind it. The learning setups HermieLab generates make use of a technique called automata learning to learn models. In this wiki, we will only summarise the basic concepts; a more detailed explanation and discussion can be found in [this awesome paper](https://learnlib.de/publication/introduction-to-automata-learning-from-a-practical-perspective/) by the LearnLib team. LearnLib is the most popular automata learning library.
 
 ## Automata Learning 
 ![Image of a Basic System Under Learning (SUL)](https://imgur.com/r6RwjCi.png)
@@ -27,6 +27,6 @@ When the Learner thinks it has successfully learned the model, it performs a 'ch
 ## Learned Models
 ![Example Mealy Machine and DFA](https://imgur.com/WaoLtTk.png)
 
-The models we can learn are Finite State Machines (FSMs). Currently, HermieLab supports learning 2 kinds of FSMs, namely Deterministic Finite Automatons (DFAs) and Mealy Machines. Finite State Machines have been around even before the inception of software engineering, therefore a lot has been written on FSMs. Instead of explaining everything here I suggest you check out X, Y or Z. [Y] 
+The models we can learn are Finite State Machines (FSMs). Currently, HermieLab supports learning 2 kinds of FSMs, namely Deterministic Finite Automatons (DFAs) and Mealy Machines. Finite State Machines have been around even before the inception of software engineering, therefore a lot has been written on FSMs. Instead of explaining everything here I suggest you check out [this](https://en.wikipedia.org/wiki/Finite-state_machine), [this](https://gamedevelopment.tutsplus.com/tutorials/finite-state-machines-theory-and-implementation--gamedev-11867) or [this](https://www.youtube.com/watch?v=vhiiia1_hC4) introduction.
 
 Using finite state models in the design and testing of software and hardware has been long established and is considered a standard practice today. A good example of a model-based testing tool is [GraphWalker](http://graphwalker.github.io/), a tool used by Spotify to test it's desktop and web player. 
