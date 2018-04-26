@@ -11,3 +11,8 @@ The FieldMethodSymbol annotation is used to create input symbols for methods whi
 
 ### @WidgetSymbol
 The WidgetSymbol annotation is used to create input symbols for events which could be handled by this widget. Currently all widgets extending javafx.scene.Node and implementing the event handler interface are supported. The supported events are: "mouse_drag_detect", "mouse_click", "mouse_drag", "mouse_enter", "mouse_exit", "mouse_move", "mouse_press" and "mouse_release"
+
+```java
+@WidgetSymbol(widgetID = "button", events = {"mouse_press","mouse_release"}, outputIDs = {"output","output"})
+public Button rhythmButton;
+```
