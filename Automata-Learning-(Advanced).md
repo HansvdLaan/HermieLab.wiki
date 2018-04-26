@@ -13,10 +13,9 @@ Furthermore, we often use 2 different kind of alphabets; an abstract and a concr
 
 # Examples of automata learning in practice
 Automata learning has been applied create behavioral models for a plentitude of systems. Below a few examples can be found:
-*[(Web applications](https://link.springer.com/chapter/10.1007%2F978-3-319-68270-9_7)
-*[test](ee)
-*[https://uu.diva-portal.org/smash/get/diva2:173263/FULLTEXT02](Communication Protocol entities)
-*[http://www.italia.cs.ru.nl/html/papers/SECTEST2013.pdf](Bank cards (EMV protocol))
+*[Web applications](https://link.springer.com/chapter/10.1007%2F978-3-319-68270-9_7)
+*[Communication Protocol entities](https://uu.diva-portal.org/smash/get/diva2:173263/FULLTEXT02)
+*[Bank cards (EMV protocol)](http://www.italia.cs.ru.nl/html/papers/SECTEST2013.pdf)
 *[http://www.sws.cs.ru.nl/publications/papers/fvaan/passport/](The new biometric European passport)
 *[https://ieeexplore.ieee.org/document/5931397/](Botnets)
 *[http://www.mbsd.cs.ru.nl/publications/papers/fvaan/ESM/main.pdf](Embedded Control Software of Printers)
