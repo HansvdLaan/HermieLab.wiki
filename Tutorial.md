@@ -107,9 +107,7 @@ Swap out the first annotation processor with the other annotation processor:
 Create a new package called experiment and move the `ApplicationAdapter`, `ApplicationInjector` and the 3 generated xml files from the hermielab package to this new package. This is to prevent the generated code being removed after you recompile the project. 
 
 Additionally, copy and paste this template experiment into the folder as well
-<details>
-  <summary>Experiment.java</summary>
-```
+
 A small explanation about the generated classes and components:
 * Experiment is a dummy experiment. It will start a learning experiment with some pre-determined variables and print out the learned model to the console. The model will be printed in DOT format, to visualize DOT files, one can use tools such as GraphViz, JUNG or this [online viewer](http://www.webgraphviz.com/). For more information about experiments, please refer to //TODO
 * ApplicationInjector is a component which makes sure all classes which are of interested to the experiment can be accessed at any point in time. For more information regarding Injectors, please refer to //TODO.
