@@ -12,8 +12,8 @@ An equivalence query checks whether the hypothesis automaton constructed up till
 Furthermore, we often use 2 different kind of alphabets; an abstract and a concrete alphabet. In HermieLab, abstract input symbols are the (generated) ID of symbols, concrete input symbols are pairs of method invocations (one method to cause behavior and one method to observe the results of this behavoir), the concrete output alphabet is a collection of Optional<Object> and the abstract output alphabet is made out of strings of booleans.
 
 # Examples of automata learning in practice
-Automata learning has been applied create behavioral models for a plentitude of systems. Below a few examples can be found, more can be seen in [X].
-*[https://link.springer.com/chapter/10.1007%2F978-3-319-68270-9_7](Web applications)
+Automata learning has been applied create behavioral models for a plentitude of systems. Below a few examples can be found:
+*[(Web applications](https://link.springer.com/chapter/10.1007%2F978-3-319-68270-9_7)
 *[test](ee)
 *[https://uu.diva-portal.org/smash/get/diva2:173263/FULLTEXT02](Communication Protocol entities)
 *[http://www.italia.cs.ru.nl/html/papers/SECTEST2013.pdf](Bank cards (EMV protocol))
