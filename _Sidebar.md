@@ -24,27 +24,3 @@
 
 # Experiments
 [[Basic Experiments]]
-
-[[Creating your own]]
-
-# Setup Components
-[[Overview]]
-
-[[Adapter]]
-
-[[Injector & Instance Manager]]
-
-[[Checkers]]
-
-[[Other]]
-
-# Advanced
-[[Default Parameter Generators]]
-
-[[GraphWalker Intergration]]
-
-[[Model Checker Intergration]]
-
-[[Model Transformations]]
-
-[[Code Generation]]
