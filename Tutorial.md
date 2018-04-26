@@ -110,6 +110,7 @@ Additionally, copy and paste this template experiment into the folder as well
 <details>
   <summary>Experiment.java</summary>
 ```java
+
 package experiment;
 
 import experiment.hermielab.ApplicationAdapter;
