@@ -9,10 +9,16 @@ The FunctionSymbol annotation is used to create a new input symbol for this func
 ### @FieldMethodSymbol
 The FieldMethodSymbol annotation is used to create input symbols for methods which could be executed on this field. For example, if you have got a field 'Button b' in your class, you can annotate it with this annotation and create an input symbol for methods executable on this field such as setVisible(boolean).
 
+```java
+@FieldMethodSymbol(fieldID = "Game", fieldMethods = {"giveTokens(int)"}, parameters = "int:10", outputIDs = "output")
+public Game game;
+```
+
 ### @WidgetSymbol
 The WidgetSymbol annotation is used to create input symbols for events which could be handled by this widget. Currently all widgets extending javafx.scene.Node and implementing the event handler interface are supported. The supported events are: "mouse_drag_detect", "mouse_click", "mouse_drag", "mouse_enter", "mouse_exit", "mouse_move", "mouse_press" and "mouse_release"
 
 ```java
-@WidgetSymbol(widgetID = "button", events = {"mouse_press","mouse_release"}, outputIDs = {"output","output"})
+@WidgetSymbol(widgetID = "button", events = {"mouse_press","mouse_release"}, 
+outputIDs = {"output","output"})
 public Button rhythmButton;
 ```
