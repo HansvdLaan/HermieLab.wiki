@@ -104,7 +104,49 @@ Swap out the first annotation processor with the other annotation processor:
 `hermielab.processor.BasicLearningSetupProcessor`. Rerun `mvn clean compile -X`. Afterward, a package named 'hermielab' will appear in your target > generated-sources > annotations folder. This contains all the components necessary to create and run a learning experiment together with a small demo experiment.
 
 ## step 4: Create and run the experiment
-Create a new package called experiment and move the `Experiment`, `ApplicationAdapter`, `ApplicationInjector` and the 3 generated xml files from the hermielab package to this new package. This is to prevent the generated code being removed after you recompile the project.
+Create a new package called experiment and move the `ApplicationAdapter`, `ApplicationInjector` and the 3 generated xml files from the hermielab package to this new package. This is to prevent the generated code being removed after you recompile the project. 
+
+Additionally, copy and paste this template experiment into the folder as well
+<details>
+  <summary>Experiment.java</summary>
+```java
+package experiment;
+
+import experiment.hermielab.ApplicationAdapter;
+import experiment.hermielab.ApplicationInjector;
+import hermielab.core.adapter.Adapter;
+import hermielab.core.instancemanager.InstanceManager;
+import hermielab.core.learningsetup.BasicMealyMachineLearningSetup;
+import hermielab.core.utils.DotWriter;
+import javafx.application.Application;
+import javafx.stage.Stage;
+import net.automatalib.automata.transout.MealyMachine;
+
+import java.nio.file.Paths;
+import java.util.Random;
+
+public class Experiment extends Application {
+
+    @Override
+    public void start(Stage primaryStage) throws Exception {
+        ApplicationInjector injector = new ApplicationInjector();
+        injector.inject();
+        Adapter adapter = new ApplicationAdapter(InstanceManager.getInstance());
+        BasicMealyMachineLearningSetup setup = new BasicMealyMachineLearningSetup(adapter,
+                Paths.get("src","main","java","experiment"),
+                "experiment1",
+                1,
+                15,
+                1000,
+                new Random(42));
+        setup.initializeOracles();
+        MealyMachine result = setup.executeExperiment();
+        System.out.println(DotWriter.toDot(setup.getAlphabet(),result));
+    }
+}
+
+```
+</details>
 
 A small explanation about the generated classes and components:
 * Experiment is a dummy experiment. It will start a learning experiment with some pre-determined variables and print out the learned model to the console. The model will be printed in DOT format, to visualize DOT files, one can use tools such as GraphViz, JUNG or this [online viewer](http://www.webgraphviz.com/). For more information about experiments, please refer to //TODO
