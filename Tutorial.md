@@ -109,45 +109,7 @@ Create a new package called experiment and move the `ApplicationAdapter`, `Appli
 Additionally, copy and paste this template experiment into the folder as well
 <details>
   <summary>Experiment.java</summary>
-```java
-
-package experiment;
-
-import experiment.hermielab.ApplicationAdapter;
-import experiment.hermielab.ApplicationInjector;
-import hermielab.core.adapter.Adapter;
-import hermielab.core.instancemanager.InstanceManager;
-import hermielab.core.learningsetup.BasicMealyMachineLearningSetup;
-import hermielab.core.utils.DotWriter;
-import javafx.application.Application;
-import javafx.stage.Stage;
-import net.automatalib.automata.transout.MealyMachine;
-
-import java.nio.file.Paths;
-import java.util.Random;
-
-public class Experiment extends Application {
-
-    @Override
-    public void start(Stage primaryStage) throws Exception {
-        ApplicationInjector injector = new ApplicationInjector();
-        injector.inject();
-        Adapter adapter = new ApplicationAdapter(InstanceManager.getInstance());
-        BasicMealyMachineLearningSetup setup = new BasicMealyMachineLearningSetup(adapter,
-                Paths.get("src","main","java","experiment"),
-                "experiment1",
-                1,
-                15,
-                1000,
-                new Random(42));
-        setup.initializeOracles();
-        MealyMachine result = setup.executeExperiment();
-        System.out.println(DotWriter.toDot(setup.getAlphabet(),result));
-    }
-}
-
-```
-
+test
 </details>
 
 A small explanation about the generated classes and components:
