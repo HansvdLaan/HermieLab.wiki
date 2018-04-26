@@ -27,6 +27,7 @@ public class HermieLabDemo extends Application {
 ## Template DFA Experiment
 ```java
 public class HermieLabDemo extends Application {
+
     @Override
     public void start(Stage primaryStage) throws Exception {
         ApplicationInjector injector = new ApplicationInjector();
