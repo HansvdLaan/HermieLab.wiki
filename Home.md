@@ -1,6 +1,6 @@
-Welcome to the HermieLab wiki!
-
 ![Hermielab_Icon](https://imgur.com/da1s9JW.png)
+
+Welcome to the HermieLab wiki!
 
 This wiki provides all the information needed to work with HermieLab, a framework for generating LearnLib automata learning setups. With these setups, developers can automatically generate models describing your program's behavior. These models allow you to employ formal methods such as Model Based Testing (MBT) and Model Checking.
 
