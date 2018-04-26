@@ -29,3 +29,21 @@ The WidgetSymbol annotation is used to create input symbols for events which cou
 outputIDs = {"output","output"})
 public Button rhythmButton;
 ```
+
+## @OutputFunction
+The OutputFunction annotation is used to create a new output function which can be referenced in a symbol.
+
+```java
+@OutputFunction(ID = "Foo")
+public String foo() {
+    //code
+}
+```
+
+## @OutputFieldMethod
+The OutputFieldMethod annotation is used to create a new output function which can be referenced in a symbol.
+
+```java
+@OutputFieldMethod(ID = "Foo", fieldMethod = "getFoo")
+public Foo screen;
+```
