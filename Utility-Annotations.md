@@ -1,7 +1,7 @@
 These are the annotations which can be used to help build the learning setups. Below all annotations are showcased together with a small example.
 
 ### @Parameter
-The annotation type {@code hermielab.annotations.util.Parameter} is used to create a new parameter which can be referenced in a symbol.
+The Parameter annotation is used to create a new parameter which can be referenced in a symbol.
 
 ```java
 @Parameter(ID = "A")
@@ -15,7 +15,7 @@ public void b(String input) {
 ```
 
 ### @ParameterGenerator
-The annotation type {@code hermielab.annotations.util.ParameterGenerator} is used to create a new parameter which can be referenced in a symbol.
+The ParameterGenerator annotation is used to create a new parameter which can be referenced in a symbol.
 ```java
 
 @ParameterGenerator(ID = "A")
@@ -30,7 +30,7 @@ public void b(String input) {
 ```
 
 ### @Predicate
-The annotation type {@code hermielab.annotations.util.Predicate} is used to create a new predicate which can be referenced in a symbol.
+The Predicate annotation is used to create a new predicate which can be referenced in a symbol.
 ```java
 @ParameterGenerator(ID = "A")
 public boolean a(){
