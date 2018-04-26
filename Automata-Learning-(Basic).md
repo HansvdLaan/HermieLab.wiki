@@ -1,5 +1,5 @@
 # How do we actually generate models?
-To start learning behavioral models, it's useful to know a bit more about the techniques behind it. The learning setups HermieLab generates make use of a technique called automata learning to learn models. In this wiki, we will only summarise the basic concepts; a more detailed explanation and discussion can be found in [this awesome paper](https://learnlib.de/publication/introduction-to-automata-learning-from-a-practical-perspective/) by the LearnLib team. LearnLib is the most popular automata learning library.
+To start learning behavioral models, it's useful to know a bit more about the techniques behind it. The learning setups HermieLab generates make use of a technique called automata learning to learn models. In this wiki, we will only summarise the basic concepts; a more detailed explanation and discussion can be found in [this awesome paper](https://learnlib.de/publication/introduction-to-automata-learning-from-a-practical-perspective/) by the LearnLib team. LearnLib is the most popular automata learning library and HermieLab is build on top of it.
 
 ## Automata Learning 
 ![Image of a Basic System Under Learning (SUL)](https://imgur.com/r6RwjCi.png)
