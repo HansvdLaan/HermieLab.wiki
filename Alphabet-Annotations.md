@@ -4,12 +4,13 @@ Currently, all primitives and strings are allowed as parameters. Furthermore, we
 Examples of parameters are: int:5, string:some_string, char:v and javaFX:mouse_press.
 
 ### @FunctionSymbol
-The FunctionSymbol annotation is used to create a new input symbol for this function.
-
+The FunctionSymbol annotation is used to create a new input symbol for this function. If no outputID is specified, the output of the function will be captured.
+```java
 @FunctionSymbol(symbolID = "FooFunction", predicates = {"PredicateA"})
-public void foo() {
+public int foo() {
     // some code
 }
+```
 
 ### @FieldMethodSymbol
 The FieldMethodSymbol annotation is used to create input symbols for methods which could be executed on this field. For example, if you have got a field 'Button b' in your class, you can annotate it with this annotation and create an input symbol for methods executable on this field such as setVisible(boolean).
