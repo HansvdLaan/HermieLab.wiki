@@ -1,6 +1,6 @@
 The generation of learning experiments consists of 3 steps. 
 
-First, you annotate the SUL, run the `hermielab.processor.AnnotationsProcessor` annotation processor which generate a file (Hermielabsettings.xml) containing an abstract model of your program and all information necessary to generate an experiment.
+First, you annotate the SUL, run the `hermielab.processor.AnnotationsProcessor` annotation processor which generate a file (Hermielabsettings.xml) containing an abstract model of your program and all information necessary to generate an experiment. Please note that only public methods and fields can be annotated. 
 
 Secondly, you run the `hermielab.processor.BasicLearningSetupProcessor` annotation processor which generates the learning setup itself.
 
