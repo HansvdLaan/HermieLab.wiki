@@ -15,13 +15,13 @@ Furthermore, we often use 2 different kind of alphabets; an abstract and a concr
 Automata learning has been applied create behavioral models for a plentitude of systems. Below a few examples can be found, more can be seen in [X].
 * [https://link.springer.com/chapter/10.1007%2F978-3-319-68270-9_7](Web applications)
 * [https://uu.diva-portal.org/smash/get/diva2:173263/FULLTEXT02](Communication Protocol entities)
-* [http://www.italia.cs.ru.nl/html/papers/SECTEST2013.pdf](Bank cards (EMV protocol)) [X]
+* [http://www.italia.cs.ru.nl/html/papers/SECTEST2013.pdf](Bank cards (EMV protocol))
 * [http://www.sws.cs.ru.nl/publications/papers/fvaan/passport/](The new biometric European passport)
 * [https://ieeexplore.ieee.org/document/5931397/](Botnets)
 * [http://www.mbsd.cs.ru.nl/publications/papers/fvaan/ESM/main.pdf](Embedded Control Software of Printers)
 
 # Challenges in practical applications
-There are six main challenges which one faces when using active automata learning to learn real-world systems (inspired by [https://link.springer.com/chapter/10.1007%2F978-3-662-45234-9_34](this paper), I added the challange of input applicability).
+There are six main challenges which one faces when using active automata learning to learn real-world systems (inspired by [https://link.springer.com/chapter/10.1007%2F978-3-662-45234-9_34](this paper), I added the challenge of input applicability).
  
 ### Interacting with real systems:
 Queries consisting of abstract input symbols have to be translated to queries consisting of concrete input symbols. Furthermore, an interface to apply these queries on the SUL and observe their results has to be established. 
