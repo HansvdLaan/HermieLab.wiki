@@ -10,7 +10,8 @@ The FunctionSymbol annotation is used to create a new input symbol for this func
 The FieldMethodSymbol annotation is used to create input symbols for methods which could be executed on this field. For example, if you have got a field 'Button b' in your class, you can annotate it with this annotation and create an input symbol for methods executable on this field such as setVisible(boolean).
 
 ```java
-@FieldMethodSymbol(fieldID = "Game", fieldMethods = {"giveTokens(int)"}, parameters = "int:10", outputIDs = "output")
+@FieldMethodSymbol(fieldID = "Game", fieldMethods = {"giveTokens(int)"}, 
+parameters = "int:10", outputIDs = "output")
 public Game game;
 ```
 
