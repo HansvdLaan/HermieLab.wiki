@@ -146,6 +146,7 @@ public class Experiment extends Application {
 }
 
 ```
+
 </details>
 
 A small explanation about the generated classes and components:
