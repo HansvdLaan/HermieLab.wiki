@@ -107,12 +107,49 @@ Swap out the first annotation processor with the other annotation processor:
 Create a new package called experiment and move the `ApplicationAdapter`, `ApplicationInjector` and the 3 generated xml files from the hermielab package to this new package. This is to prevent the generated code being removed after you recompile the project. 
 
 Additionally, copy and paste this template experiment into the folder as well
+```java
+package experiment;
+
+import experiment.hermielab.ApplicationAdapter;
+import experiment.hermielab.ApplicationInjector;
+import hermielab.core.adapter.Adapter;
+import hermielab.core.instancemanager.InstanceManager;
+import hermielab.core.learningsetup.BasicMealyMachineLearningSetup;
+import hermielab.core.utils.DotWriter;
+import javafx.application.Application;
+import javafx.stage.Stage;
+import net.automatalib.automata.transout.MealyMachine;
+
+import java.nio.file.Paths;
+import java.util.Random;
+
+public class Experiment extends Application {
+
+    @Override
+    public void start(Stage primaryStage) throws Exception {
+        ApplicationInjector injector = new ApplicationInjector();
+        injector.inject();
+        Adapter adapter = new ApplicationAdapter(InstanceManager.getInstance());
+        BasicMealyMachineLearningSetup setup = new BasicMealyMachineLearningSetup(adapter,
+                Paths.get("src","main","java","experiment"),
+                "experiment1",
+                1,
+                15,
+                1000,
+                new Random(42));
+        setup.initializeOracles();
+        MealyMachine result = setup.executeExperiment();
+        System.out.println(DotWriter.toDot(setup.getAlphabet(),result));
+    }
+}
+
+```
 
 A small explanation about the generated classes and components:
-* Experiment is a dummy experiment. It will start a learning experiment with some pre-determined variables and print out the learned model to the console. The model will be printed in DOT format, to visualize DOT files, one can use tools such as GraphViz, JUNG or this [online viewer](http://www.webgraphviz.com/). For more information about experiments, please refer to //TODO
-* ApplicationInjector is a component which makes sure all classes which are of interested to the experiment can be accessed at any point in time. For more information regarding Injectors, please refer to //TODO.
-* The Adapter is a component which allows the Learner to communicate with our SUT. For more information about the adapter, please refer to //TODO.
-* The checkers file contains information necessary for the checker. To see an example where the checker is needed, please try out //TODO.
+* Experiment is a small example experiment. It will start a learning experiment with some pre-determined variables and print out the learned model to the console. The model will be printed in DOT format, to visualize DOT files, one can use tools such as GraphViz, JUNG or this [online viewer](http://www.webgraphviz.com/). In the future, we aim to generate experiments directly.
+* ApplicationInjector is a component which makes sure all classes which are of interested to the experiment can be accessed at any point in time.
+* The Adapter is a component which allows the Learner to communicate with our SUT. 
+* The checkers file contains information necessary for the checker. The checker is the component which checks the predicates. For more information about predicates, please take a look at [this](https://github.com/HansvdLaan/HermieLab/wiki/Predicates).
 * The experiments file contains all information regarding the experiments. Namely, it contains the experiment ID, which kind of automaton we're going to learn, which oracles are going to be used and the experiments input alphabet. 
 * The mappings file contains information on how to map abstract symbols to concrete symbols and vice versa.
 
@@ -151,6 +188,7 @@ public void start0() {
 ```
 
 Congratulations, you now have a working learning setup! Comment out the <annotationProcessors> and <annotationProcessor> elements from your POM, run the experiment and observe the learned model. You can copy and paste the learned model into [GraphViz](http://www.webgraphviz.com/) to visualize it.
+
 ## step 5: Set up a regression test
 TBA
 
@@ -158,3 +196,4 @@ TBA
 TBA
 
 ## extra: Learn how to play a song (DFA)
+If you want a small challenge, try to learn a DFA of this program. Replace "MealyMachine" with "DFA" in the `Start` annotation and make the input symbols return either true or false depending if a Song is currently being played or not. Hint: If you give the outputIDs of the FunctionSymbol a reference to a non-existing output function or output field method, an empty stub will be generated in the adapter and you can fill these in and make them return booleans. 
