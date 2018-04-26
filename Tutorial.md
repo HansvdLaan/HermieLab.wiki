@@ -109,7 +109,9 @@ Create a new package called experiment and move the `ApplicationAdapter`, `Appli
 Additionally, copy and paste this template experiment into the folder as well
 <details>
   <summary>Experiment.java</summary>
+```
 test
+```
 </details>
 
 A small explanation about the generated classes and components:
