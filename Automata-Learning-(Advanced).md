@@ -13,12 +13,12 @@ Furthermore, we often use 2 different kind of alphabets; an abstract and a concr
 
 # Examples of automata learning in practice
 Automata learning has been applied create behavioral models for a plentitude of systems. Below a few examples can be found:
-*[Web applications](https://link.springer.com/chapter/10.1007%2F978-3-319-68270-9_7)
-*[Communication Protocol entities](https://uu.diva-portal.org/smash/get/diva2:173263/FULLTEXT02)
-*[Bank cards (EMV protocol)](http://www.italia.cs.ru.nl/html/papers/SECTEST2013.pdf)
-*[http://www.sws.cs.ru.nl/publications/papers/fvaan/passport/](The new biometric European passport)
-*[https://ieeexplore.ieee.org/document/5931397/](Botnets)
-*[http://www.mbsd.cs.ru.nl/publications/papers/fvaan/ESM/main.pdf](Embedded Control Software of Printers)
+* [Web applications](https://link.springer.com/chapter/10.1007%2F978-3-319-68270-9_7)
+* [Communication Protocol entities](https://uu.diva-portal.org/smash/get/diva2:173263/FULLTEXT02)
+* [Bank cards (EMV protocol)](http://www.italia.cs.ru.nl/html/papers/SECTEST2013.pdf)
+* [The new biometric European passport](http://www.sws.cs.ru.nl/publications/papers/fvaan/passport/)
+* [Botnets](https://ieeexplore.ieee.org/document/5931397/)
+* [Embedded Control Software of Printers](http://www.mbsd.cs.ru.nl/publications/papers/fvaan/ESM/main.pdf)
 
 # Challenges in practical applications
 There are six main challenges which one faces when using active automata learning to learn real-world systems (inspired by [https://link.springer.com/chapter/10.1007%2F978-3-662-45234-9_34](this paper), I added the challenge of input applicability).
